@@ -2,7 +2,8 @@
 title: ""
 ---
 
-# Gli strumenti ci sono già. Manca l'adozione.
+# Gli strumenti ci sono già.  
+Manca l'adozione.
 
 Aiuto i manager a capire come la loro azienda usa davvero ciò che ha comprato. E ad accelerare
 quell'uso fino a un risultato che si misura.
@@ -10,6 +11,8 @@ quell'uso fino a un risultato che si misura.
 [Scrivimi](mailto:maurizio.delmonte@gmail.com)
 
 ## Chi sono
+
+{{< figure src="/img/maurizio.png" alt="Maurizio Delmonte" class="foto-profilo" >}}
 
 Sono stato sviluppatore, poi project manager, poi responsabile della trasformazione digitale.
 Venticinque anni di lavoro, quasi tutti da remoto: dal 2006, prima che esistessero gli strumenti
@@ -70,13 +73,16 @@ cosa hai comprato, chi lo usa, cosa non torna.
 
 ## Adesso
 
-Ultimo aggiornamento: 15 novembre 2026.
+Ultimo aggiornamento: 28 novembre 2026.
 
-Sto costruendo [da completare].
+Sto traducendo venticinque anni di lavoro nel mondo aperto dall'AI: come cambiano i team, cosa
+significa sviluppare software, cosa sarà possibile fra tre anni.
 
-Leggo per mestiere [da completare].
+Leggo Karpathy, DHH e Antirez per capire dove stiamo andando; Harari e Briana May per tenere
+l'umanità al centro.
 
-Ho cambiato idea su [da completare].
+Pensavo che adottare gli strumenti AI fosse facile. Vedo troppe persone che non hanno capito come
+stanno cambiando il lavoro.
 
 ## Contatti
 

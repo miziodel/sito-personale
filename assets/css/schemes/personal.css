@@ -1,0 +1,40 @@
+/* Personal scheme — sito/stile.md, 2026-11-18 */
+:root {
+  --color-neutral: 250, 250, 250;
+  /* Gray */
+  --color-neutral-50: 250, 250, 250;
+  --color-neutral-100: 244, 244, 244;
+  --color-neutral-200: 228, 228, 228;
+  --color-neutral-300: 212, 212, 212;
+  --color-neutral-400: 161, 161, 161;
+  --color-neutral-500: 113, 113, 113;
+  --color-neutral-600: 82, 82, 82;
+  --color-neutral-700: 63, 63, 63;
+  --color-neutral-800: 39, 39, 39;
+  --color-neutral-900: 24, 24, 24;
+  --color-neutral-950: 14, 16, 18;
+  /* Rust */
+  --color-primary-50: 251, 235, 229;
+  --color-primary-100: 246, 216, 204;
+  --color-primary-200: 238, 180, 158;
+  --color-primary-300: 228, 144, 114;
+  --color-primary-400: 213, 108, 73;
+  --color-primary-500: 180, 84, 47;
+  --color-primary-600: 154, 70, 39;
+  --color-primary-700: 125, 56, 31;
+  --color-primary-800: 95, 42, 23;
+  --color-primary-900: 66, 29, 16;
+  --color-primary-950: 42, 18, 10;
+  /* Gray */
+  --color-secondary-50: 245, 245, 245;
+  --color-secondary-100: 229, 229, 229;
+  --color-secondary-200: 212, 212, 212;
+  --color-secondary-300: 163, 163, 163;
+  --color-secondary-400: 115, 115, 115;
+  --color-secondary-500: 82, 82, 82;
+  --color-secondary-600: 64, 64, 64;
+  --color-secondary-700: 38, 38, 38;
+  --color-secondary-800: 23, 23, 23;
+  --color-secondary-900: 14, 16, 18;
+  --color-secondary-950: 10, 11, 12;
+}

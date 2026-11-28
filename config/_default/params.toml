@@ -1,6 +1,6 @@
-colorScheme = "congo"
+colorScheme = "personal"
 defaultAppearance = "light"
-autoSwitchAppearance = true
+autoSwitchAppearance = false
 
 enableSearch = false
 enableCodeCopy = true
@@ -17,8 +17,8 @@ fingerprintAlgorithm = "sha256"
 [footer]
   showCopyright = true
   showThemeAttribution = false
-  showAppearanceSwitcher = true
-  showScrollToTop = true
+  showAppearanceSwitcher = false
+  showScrollToTop = false
 
 [homepage]
   layout = "custom"
