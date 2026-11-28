@@ -1,0 +1,13 @@
+baseURL = "http://localhost:1313/"
+languageCode = "it"
+defaultContentLanguage = "it"
+title = "Maurizio Delmonte"
+theme = "congo"
+enableRobotsTXT = true
+summaryLength = 0
+
+[pagination]
+  pagerSize = 15
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]

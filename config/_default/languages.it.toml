@@ -1,0 +1,17 @@
+locale = "it-IT"
+label = "Italiano"
+direction = "ltr"
+weight = 1
+
+title = "Maurizio Delmonte"
+copyright = "© 2026 Maurizio Delmonte"
+
+[params]
+  dateFormat = "2 January 2006"
+  mainSections = ["casi", "scritti"]
+  description = "Gli strumenti ci sono già. Manca l'adozione."
+
+[params.author]
+  name = "Maurizio Delmonte"
+  headline = "Facilitatore AI"
+  bio = ""
