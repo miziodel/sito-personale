@@ -12,3 +12,9 @@
   name = "Scritti"
   pageRef = "scritti"
   weight = 30
+
+[[main]]
+  name = "Tema"
+  weight = 90
+  [main.params]
+    action = "appearance"

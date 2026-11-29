@@ -2,8 +2,7 @@
 title: ""
 ---
 
-# Gli strumenti ci sono già.  
-Manca l'adozione.
+<h1 class="hero">Gli strumenti ci sono già. <span class="hero-enfasi">Manca l'adozione.</span></h1>
 
 Aiuto i manager a capire come la loro azienda usa davvero ciò che ha comprato. E ad accelerare
 quell'uso fino a un risultato che si misura.
@@ -18,48 +17,43 @@ Sono stato sviluppatore, poi project manager, poi responsabile della trasformazi
 Venticinque anni di lavoro, quasi tutti da remoto: dal 2006, prima che esistessero gli strumenti
 per farlo.
 
-Nel 2025, in WEP, ho visto un software potente usato a pieno da meno del 5% delle persone. Non era
-un problema di codice: era che nessuno aveva progettato l'adozione. Da lì il lavoro ha preso una
-forma. Prima capire come le persone lavorano davvero, poi scegliere cosa costruire, poi misurare se
-ha cambiato qualcosa.
+Nel 2025, in un'azienda, ho visto un software potente usato a pieno da meno del 5% delle persone.
+Non era un problema di codice: era che nessuno aveva progettato l'adozione. Da lì il lavoro ha
+preso una forma. Prima capire come le persone lavorano davvero, poi scegliere cosa costruire, poi
+misurare se ha cambiato qualcosa.
 
-Non vendo software e non vendo trasformazione per il gusto di farla. La trasformazione serve un
-obiettivo più alto, altrimenti è un costo che si presenta come investimento.
+In 20 TAB ho fatto product management e ho imparato come si fa crescere un team tecnico.
 
-Le persone con cui lavoro meglio hanno un problema concreto e cinquanta persone da coordinare:
-sanno che l'AI sta entrando in azienda, non sanno dove, e non vogliono scoprirlo dai fornitori.
+Non vendo soluzioni pronte e non vendo trasformazione per il gusto di farla. La trasformazione
+serve un obiettivo più alto, altrimenti è un costo che si presenta come investimento.
+
+Lavoro con manager che coordinano cinquanta persone, ma anche con team di tre. Hanno un problema
+concreto: sanno che l'AI sta entrando in azienda, non sanno dove, e non vogliono scoprirlo dai
+fornitori.
 
 ## Due criteri
 
-Il costo di mantenerlo. Ho costruito un kit per installare questo sistema di note su un'altra
-macchina: è alla 0.1.4 e non l'ho venduto. Oggi non c'è nessuno che lo usa, quindi non lo spingo e
-non ho motivo di tenerlo acceso. Si distribuisce il giorno in cui serve a qualcuno. Una cosa che
-costruisco deve valere anche il giorno in cui non ho più voglia di guardarla.
+Il costo di mantenerlo. In un'azienda un software comprato e mantenuto lo usava meno del 5% delle
+persone. Il problema non era il prezzo: era il costo di tenerlo vivo. Da allora, prima di costruire
+o comprare, chiedo chi lo manterrà e per quanto. Una cosa deve valere anche il giorno in cui non ho
+più voglia di guardarla.
 
 Il mandato. In un progetto per un gruppo internazionale dell'ottica ero quello che esegue: nessun
 potere decisionale, e ho tenuto botta a costo del burnout. Da allora un incarico lo prendo se ho il
 mandato di cambiare la cosa di cui rispondo. Per questo ho detto no a IT Manager e CTO: quei titoli
 difendono, non propongono.
 
-## Sei cose che ho fatto
+## Casi in azienda
 
-Audio fuori dal cloud del vendor. Zero byte mandati ai server del produttore: la rete, durante
-l'estrazione, la nega il kernel.
+Un software comprato e usato a pieno da meno del 5% delle persone. Tre owner formati, un sito con
+il costo di acquisizione in calo.
 
-Un NAS di famiglia, misurato. 636 giorni di backup dichiarati ok che non coprivano 1,95 TB.
+Un gruppo internazionale dell'ottica. Ero quello che esegue, senza mandato. Ho tenuto botta a costo
+del burnout.
 
-25 giorni di viaggio, pianificati e vissuti. 30 documenti per 4.008 righe, ridotti a un markdown di
-635.
+20 TAB. Product management e crescita di un team tecnico.
 
-Una pipeline che non inventa numeri. Zero numeri assenti su 58 citati.
-
-Un secondo cervello con un agente dentro. Quattro soggetti su quattro ripristinati con lo stesso
-sha256.
-
-Un'estensione multi-LLM costruita senza saperlo fare. Quattro casi di test diventati nove, nessuno
-rosso.
-
-[I sei casi](/casi/)
+[I casi](/casi/)
 
 ## Un blocco: 800 €, 8 ore incluse
 
