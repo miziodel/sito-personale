@@ -1,0 +1,29 @@
+---
+title: "Da product owner ad agile coach"
+date: 2026-11-28
+---
+
+## Il problema
+
+Un team di sviluppo e design che punta alla perfezione del software, non al valore percepito dal
+cliente.
+
+## Cosa ho fatto
+
+Sono entrato product owner e sono uscito agile coach. Ho lavorato con Fabio Armani e poi l'ho
+sostituito come coach del team.
+
+## I numeri
+
+| Prima | Dopo | Da dove viene |
+|---|---|---|
+| Team guidato da un coach esterno | Team che lavora come product team | dichiarato dal committente |
+
+## Cosa non ha funzionato
+
+È difficile far capire a uno sviluppatore che punta alla perfezione cosa significa lavorare per un
+committente che vuole ridurre il costo di sviluppare la soluzione giusta.
+
+## La domanda del cliente
+
+"Il mio team tecnico lavora per la perfezione o per il valore?"

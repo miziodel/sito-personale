@@ -3,8 +3,8 @@ title: "Casi"
 layout: "single"
 ---
 
-Sei cose che ho fatto. Ognuna con tre numeri e la fonte. Nessun logo, nessuna testimonianza.
+Tre casi in azienda. Ognuno con il problema, cosa ho fatto, i numeri e cosa non ha funzionato.
 
-- [Audio fuori dal cloud del vendor](/casi/audio-fuori-cloud/)
-- [Un NAS di famiglia, misurato](/casi/nas-famiglia/)
-- [25 giorni di viaggio](/casi/viaggio/)
+- [Un software potente, usato da pochi](/casi/adozione-software/)
+- [Da quattro persone a centinaia di negozi](/casi/supporto-negozi/)
+- [Da product owner ad agile coach](/casi/team-prodotto/)
