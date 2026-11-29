@@ -22,7 +22,8 @@ Non era un problema di codice: era che nessuno aveva progettato l'adozione. Da l
 preso una forma. Prima capire come le persone lavorano davvero, poi scegliere cosa costruire, poi
 misurare se ha cambiato qualcosa.
 
-In 20 TAB ho fatto product management e ho imparato come si fa crescere un team tecnico.
+In 20tab sono entrato product owner e sono uscito agile coach: ho imparato a far crescere un team
+di sviluppo e design verso il valore percepito dal cliente.
 
 Non vendo soluzioni pronte e non vendo trasformazione per il gusto di farla. La trasformazione
 serve un obiettivo più alto, altrimenti è un costo che si presenta come investimento.
@@ -33,10 +34,10 @@ fornitori.
 
 ## Due criteri
 
-Il costo di mantenerlo. In un'azienda un software comprato e mantenuto lo usava meno del 5% delle
-persone. Il problema non era il prezzo: era il costo di tenerlo vivo. Da allora, prima di costruire
-o comprare, chiedo chi lo manterrà e per quanto. Una cosa deve valere anche il giorno in cui non ho
-più voglia di guardarla.
+Il costo di mantenerlo. In un'azienda il software di gestione era potente, ma solo chi aveva
+costruito le funzioni sapeva usarle. Il costo non era il prezzo: era la conoscenza chiusa in poche
+persone. Da allora, prima di costruire o comprare, chiedo chi lo manterrà e per quanto. Una cosa
+deve valere anche il giorno in cui non ho più voglia di guardarla.
 
 Il mandato. In un progetto per un gruppo internazionale dell'ottica ero quello che esegue: nessun
 potere decisionale, e ho tenuto botta a costo del burnout. Da allora un incarico lo prendo se ho il
@@ -45,13 +46,14 @@ difendono, non propongono.
 
 ## Casi in azienda
 
-Un software comprato e usato a pieno da meno del 5% delle persone. Tre owner formati, un sito con
-il costo di acquisizione in calo.
+Un software potente che solo chi lo aveva costruito sapeva usare. Ho formato tre owner e diffuso la
+cultura di prodotto; il sito ha ridotto il costo di acquisizione.
 
-Un gruppo internazionale dell'ottica. Ero quello che esegue, senza mandato. Ho tenuto botta a costo
-del burnout.
+Da un prototipo con quattro persone a centinaia di negozi in un anno e mezzo, con un team di oltre
+venti e un supporto costruito da zero.
 
-20 TAB. Product management e crescita di un team tecnico.
+Da product owner ad agile coach: un team di sviluppo e design che impara a lavorare per il valore
+percepito, non per la perfezione.
 
 [I casi](/casi/)
 
