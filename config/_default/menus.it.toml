@@ -9,11 +9,6 @@
   weight = 20
 
 [[main]]
-  name = "Scritti"
-  pageRef = "scritti"
-  weight = 30
-
-[[main]]
   name = "Tema"
   weight = 90
   [main.params]
