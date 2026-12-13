@@ -2,7 +2,7 @@
 title: ""
 ---
 
-<p class="occhiello">Per chi ha cinquanta persone da coordinare, anche a distanza</p>
+<p class="etichetta">Per chi ha cinquanta persone da coordinare, anche a distanza</p>
 
 # Un progetto riesce quando chi decide e chi usa si parlano prima.
 
@@ -21,7 +21,7 @@ Il primo incontro non si paga.
 Ognuno ha la sua scorciatoia: un prompt, un file, una copia del foglio. Funziona per lui e non è scritta da
 nessuna parte. Se quella persona va in ferie il lavoro si ferma, se va via si perde.
 
-<p class="da-dove">Da dove si parte</p>
+<p class="etichetta">Da dove si parte</p>
 
 Far raccontare il processo a chi lo fa, e ridurlo a una pagina che un altro sappia seguire.
 
@@ -30,7 +30,7 @@ Far raccontare il processo a chi lo fa, e ridurlo a una pagina che un altro sapp
 Le persone incollano contratti, listini ed email dei clienti dentro gli strumenti AI perché è comodo. Nessuno
 ha mai scritto cosa può uscire dall'azienda, cosa no, e chi risponde se qualcosa esce.
 
-<p class="da-dove">Da dove si parte</p>
+<p class="etichetta">Da dove si parte</p>
 
 Un criterio di una pagina: cosa si può incollare, cosa resta dentro, dove sta scritto.
 
@@ -39,7 +39,7 @@ Un criterio di una pagina: cosa si può incollare, cosa resta dentro, dove sta s
 Le cose cambiano una persona alla volta, una scorciatoia alla volta. Senza un riferimento preso prima non si
 distingue il miglioramento dal peggioramento, e a fine anno resta la sensazione che non sia cambiato niente.
 
-<p class="da-dove">Da dove si parte</p>
+<p class="etichetta">Da dove si parte</p>
 
 Fissare il riferimento prima di toccare qualsiasi cosa: due o tre numeri che esistono già, e come si leggono.
 
@@ -48,7 +48,7 @@ Fissare il riferimento prima di toccare qualsiasi cosa: due o tre numeri che esi
 Una giornata, un corso, qualche appunto. Nessuno ha provato a rifarlo sul lavoro vero, quindi si torna al
 modo di prima.
 
-<p class="da-dove">Da dove si parte</p>
+<p class="etichetta">Da dove si parte</p>
 
 Scegliere una prova piccola ma vera, un preventivo o un verbale o un report, fatta da chi quel lavoro lo fa
 tutti i giorni. Al secondo incontro si riparte da com'è andata.
