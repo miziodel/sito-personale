@@ -2,6 +2,8 @@
 title: ""
 ---
 
+<div class="banda hero">
+
 <p class="etichetta">Per chi ha cinquanta persone da coordinare, anche a distanza</p>
 
 # Un progetto riesce quando chi decide e chi usa si parlano prima.
@@ -19,6 +21,8 @@ anni, quasi tutti da remoto, dal 2006.
 <p class="nota">Venticinque anni dal 2001, da remoto dal 2006 (stories.md, verificato).</p>
 
 Il primo incontro non si paga.
+
+</div>
 
 ## Ti riconosci in una di queste?
 
