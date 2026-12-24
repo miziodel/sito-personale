@@ -9,7 +9,7 @@ title: ""
 # Un progetto riesce quando chi decide e chi usa si parlano prima.
 
 <figure class="foto-profilo">
-  <img src="/img/maurizio-ritratto.jpg" alt="Maurizio Delmonte" width="120" height="150">
+  <img src="/img/maurizio-ritratto.png" alt="Maurizio Delmonte" width="120" height="150">
 </figure>
 
 Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io sto nel mezzo, con i
