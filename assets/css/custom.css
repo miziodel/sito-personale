@@ -174,8 +174,42 @@ figure.foto-profilo {
 }
 
 figure.foto-profilo img {
+  display: block;
+  width: 100%;
+  height: auto;
   filter: grayscale(1);
   border-radius: 0;
+}
+
+.situazioni {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(24px, 3.4vw, 46px);
+  row-gap: clamp(28px, 3vw, 40px);
+  margin: 0 0 28px;
+}
+
+.situazione {
+  min-width: 0;
+}
+
+.prose .situazione h3 {
+  margin: 0 0 10px;
+}
+
+.situazione .etichetta {
+  margin: 14px 0 4px;
+}
+
+.situazione p {
+  margin: 0 0 10px;
+}
+
+@media (max-width: 719px) {
+  .situazioni {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 32px;
+  }
 }
 
 .etichetta, .nota {
