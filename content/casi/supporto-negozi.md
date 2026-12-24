@@ -28,3 +28,5 @@ Il ruolo era tecnico, senza mandato sul prodotto. Ho tenuto botta a costo del bu
 ## La domanda del cliente
 
 "Chi mantiene il sistema quando è in centinaia di negozi?"
+
+<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>

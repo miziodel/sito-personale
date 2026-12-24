@@ -18,7 +18,7 @@ preventivazione.
 
 | Prima | Dopo | Da dove viene |
 |---|---|---|
-| Uso pieno sotto il 5% | Tre owner formati | dichiarato dal committente |
+| Uso pieno di una minoranza delle persone | Tre owner formati | dichiarato dal committente |
 | Sito con costo di acquisizione alto | Costo in calo | dichiarato dal committente |
 
 ## Cosa non ha funzionato
@@ -28,3 +28,5 @@ Nessuno aveva progettato l'adozione. Le funzioni c'erano, ma il modo di usarle n
 ## La domanda del cliente
 
 "La mia azienda ha comprato gli strumenti. Perché nessuno li usa?"
+
+<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>

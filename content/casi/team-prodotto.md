@@ -27,3 +27,5 @@ committente che vuole ridurre il costo di sviluppare la soluzione giusta.
 ## La domanda del cliente
 
 "Il mio team tecnico lavora per la perfezione o per il valore?"
+
+<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>

@@ -25,6 +25,7 @@
   --warm: #E7E4DE;
   --band-fg: #0E1012;
   --band-muted: #5B6167;
+  --accent-band: #A64928; /* ruggine leggibile sulla sabbia: 4,59 a 1 */
   --corpo: clamp(17px, .5vw + 12px, 21px);
   --col: min(calc(var(--corpo) * 35.3), 760px);
   --pad: clamp(20px, 4vw, 96px);
@@ -72,6 +73,12 @@ nav a:hover {
   text-decoration-thickness: 1px;
 }
 
+/* skip link: leggibile quando prende il fuoco */
+a[href="#main-content"],
+a[href="#main-content"] span {
+  color: #0E1012 !important;
+}
+
 html.dark {
   --bg: #101214;
   --fg: #E9EBEC;
@@ -93,6 +100,18 @@ html.dark {
   color: var(--fg);
   font-size: var(--corpo);
   line-height: 1.6;
+  /* la tipografia del tema legge --tw-prose-*: li lego ai token del sito, chiaro e scuro */
+  --tw-prose-body: var(--fg);
+  --tw-prose-headings: var(--fg);
+  --tw-prose-bold: var(--fg);
+  --tw-prose-links: var(--accent);
+  --tw-prose-counters: var(--muted);
+  --tw-prose-bullets: var(--muted);
+  --tw-prose-hr: var(--rule);
+  --tw-prose-th-borders: var(--rule);
+  --tw-prose-td-borders: var(--rule);
+  --tw-prose-captions: var(--muted);
+  --tw-prose-quotes: var(--fg);
 }
 
 /* testata allineata alla colonna, come in R1 */
@@ -106,7 +125,7 @@ header nav > div > a {
   font-size: 19px;
   line-height: 1.2;
   letter-spacing: -.02em;
-  color: var(--fg);
+  color: var(--fg) !important;
 }
 
 header nav ul a,
@@ -116,13 +135,13 @@ header nav ul button {
   line-height: 1.4;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: var(--muted);
+  color: var(--muted) !important;
   font-weight: 400;
 }
 
 header nav ul a:hover,
 header nav ul button:hover {
-  color: var(--fg);
+  color: var(--fg) !important;
 }
 
 /* la banda della hero, come in R1 */
@@ -136,7 +155,7 @@ header nav ul button:hover {
 }
 
 .banda.hero .etichetta {
-  color: var(--band-muted);
+  color: var(--accent-band);
   letter-spacing: .12em;
   margin: 0 0 clamp(18px, 2.6vw, 30px);
 }
@@ -149,6 +168,7 @@ header nav ul button:hover {
   font-weight: 500;
   margin: 0 0 28px;
   max-width: none;
+  color: var(--band-fg);
 }
 
 .banda.hero p {
@@ -171,6 +191,7 @@ header nav ul button:hover {
 }
 
 .prose h2 {
+  position: relative;
   font-size: 30px;
   line-height: 33px;
   letter-spacing: -.025em;
@@ -178,6 +199,15 @@ header nav ul button:hover {
   margin: var(--gap) 0 16px;
   padding-top: var(--gap);
   border-top: 1px solid var(--rule);
+}
+
+.prose h2::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 56px;
+  border-top: 3px solid var(--accent);
 }
 
 .prose h3 {
@@ -268,6 +298,7 @@ figure.foto-profilo img {
 
 .situazione .etichetta {
   margin: 14px 0 4px;
+  color: var(--accent);
 }
 
 .situazione p {

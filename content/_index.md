@@ -4,9 +4,9 @@ title: ""
 
 <div class="banda hero">
 
-<p class="etichetta">Per chi ha cinquanta persone da coordinare, anche a distanza</p>
+<p class="etichetta">Per chi vuole accelerare con l'AI, dal lavoro di tutti i giorni</p>
 
-# Un progetto riesce quando chi decide e chi usa si parlano prima.
+# L'AI funziona quando chi decide e chi la usa si parlano prima.
 
 <figure class="foto-profilo">
   <img src="/img/maurizio-ritratto.png" alt="Maurizio Delmonte" width="120" height="150">
@@ -15,16 +15,18 @@ title: ""
 Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io sto nel mezzo, con i
 processi, il software e le persone.
 
-Sono stato sviluppatore, poi project manager, poi responsabile della trasformazione digitale: venticinque
-anni, quasi tutti da remoto, dal 2006.
-
-<p class="nota">Venticinque anni dal 2001, da remoto dal 2006 (stories.md, verificato).</p>
+Ingegnere di formazione, sono stato sviluppatore, poi project manager, poi product owner, infine
+responsabile della trasformazione digitale: venticinque anni, quasi tutti da remoto, dal 2006.
 
 Il primo incontro non si paga.
 
 </div>
 
 ## Ti riconosci in una di queste?
+
+Perché l'AI acceleri serve il resto: un processo scritto che altri sanno seguire, una regola su cosa entra
+negli strumenti, un riferimento per misurare, una prova che resta. Sono le quattro cose che porto sul
+tavolo.
 
 <div class="situazioni">
 
@@ -83,16 +85,9 @@ tutti i giorni. Al secondo incontro si riparte da com'è andata.
 
 </div>
 
-Quattro situazioni, un metodo. Prima quanto costa, poi da dove viene.
+Quattro situazioni, un metodo.
 
-## Quanto costa
-
-Un blocco sono 800 euro e otto ore: un incontro di mezza giornata con i materiali e una prova da fare in
-azienda. Le otto ore sono un tetto: se il lavoro cresce mi fermo e te lo dico prima.
-
-<p class="nota">Prezzo dichiarato e ancora da validare (Sabbatico/offerta.md).</p>
-
-## Da dove viene
+## Perché faccio questo lavoro
 
 Nel 2025, nel mio ultimo lavoro, un software costruito in casa: potente, pieno di funzioni, cresciuto per
 anni richiesta dopo richiesta. Chi chiedeva aveva una responsabilità e una visione, e chiedere era il suo
@@ -100,17 +95,11 @@ lavoro. Chi doveva usarlo aveva una giornata da fare, con il software in mezzo.
 
 Lo usava a pieno una minoranza delle persone.
 
-Nel film con Kevin Costner basta costruire il campo perché arrivino i giocatori. In azienda si costruisce, e
-chi doveva arrivare resta al foglio di calcolo.
+La colpa non serve a nessuno. Serviva attraversare la distanza prima del rilascio: capire il processo da chi
+lo fa, scegliere cosa costruire, decidere chi cambia abitudini e con quale supporto. È da lì che viene la
+frase qui sopra.
 
-La colpa non serve a nessuno. Serve attraversare la distanza prima del rilascio: capire il processo da chi lo
-fa, scegliere cosa costruire, decidere chi cambia abitudini e con quale supporto.
-
-La gestione del prodotto che parte da qui guarda ai bisogni reali e ai lavori che il software deve far fare.
-Serve, e non basta: un prodotto nuovo resta nuovo finché l'adozione non entra nel piano operativo, con
-qualcuno che la possiede.
-
-<p class="nota">Software costruito in casa: dichiarato il 2026-12-12 (sito/prototipo/registri/INDICE.md).</p>
+La storia intera è un caso: [Un software potente, usato da pochi](/casi/adozione-software/).
 
 ## Come lavoro
 
@@ -123,40 +112,13 @@ qualcuno che la possiede.
 Il secondo passo è quello che si salta più spesso. Le richieste arrivano da chi il processo non lo esegue, e
 nessuno ha ancora chiesto a chi ci lavora dentro cosa gli manca.
 
-<p class="nota">Il metodo in cinque passi, detto il 2026-11-15 (brand/self-brief-personale.md).</p>
+Due cose valgono per ogni incarico. La prima: lo prendo se ho il mandato di cambiare la cosa di cui
+rispondo. Per questo ho detto no a IT Manager e CTO: quei titoli difendono, non propongono. La seconda: una
+cosa che costruisco deve valere anche il giorno in cui non ho più voglia di guardarla.
 
-## Due criteri che tengono
-
-### Il costo di mantenere
-
-Ho costruito un kit per installare questo sistema di note su un'altra macchina: è alla 0.1.4 e non l'ho
-venduto. Oggi non c'è nessuno che lo usa, quindi non lo spingo e non ho motivo di tenerlo acceso. Si
-distribuisce il giorno in cui serve a qualcuno. Una cosa che costruisco deve valere anche il giorno in cui
-non ho più voglia di guardarla.
-
-<p class="nota">Versione 0.1.4 (second-brain-kit).</p>
-
-### Il mandato
-
-In un progetto per un gruppo internazionale dell'ottica ero quello che esegue: nessun potere decisionale, e
-ho tenuto botta a costo del burnout. Da allora un incarico lo prendo se ho il mandato di cambiare la cosa di
-cui rispondo. Per questo ho detto no a IT Manager e CTO: quei titoli difendono, non propongono.
-
-## Sei cose che ho fatto
+## Tre cose che ho fatto
 
 Ognuna ha un numero, e il numero è il motivo per cui la racconto.
-
-### Audio fuori dal cloud del vendor
-
-Zero byte mandati ai server del produttore: la rete, durante l'estrazione, la nega il kernel.
-
-### Un NAS di famiglia, misurato
-
-636 giorni di backup dichiarati ok che non coprivano 1,95 TB.
-
-### 25 giorni di viaggio, pianificati e vissuti
-
-30 documenti per 4.008 righe, ridotti a un markdown di 635.
 
 ### Una pipeline che non inventa numeri
 
@@ -170,22 +132,16 @@ Quattro soggetti su quattro ripristinati con lo stesso sha256.
 
 Quattro casi di test diventati nove, nessuno rosso.
 
-Tutte e sei riguardano la mia vita o la mia macchina: dicono che misuro quello che faccio. La storia che
-riguarda un'azienda è quella del 2025 e l'hai già letta.
-
-<p class="nota">Fonti: CASO.md dei progetti pocket-sync, nas-hardening-matter-5580, trip-app-26, ai-impact-newsletter, my-brain-full-crew-hermes, ai-sidekick.</p>
+Sono cose mie, non di un cliente: dicono che misuro quello che faccio. La storia che riguarda un'azienda è
+quella del 2025, qui sopra.
 
 ## Cosa mi scrivi
 
-Se in azienda hai un progetto che non decolla, raccontami una cosa sola: chi lo ha chiesto, e chi lo usa
-ogni giorno. Da lì si capisce dove intervenire.
+Se in azienda vuoi accelerare con l'AI, raccontami una cosa sola: chi lo ha chiesto, e chi la usa ogni
+giorno. Da lì si capisce dove intervenire.
 
 [maurizio.delmonte@gmail.com](mailto:maurizio.delmonte@gmail.com)
-
-<p class="nota">Indirizzo provvisorio (sito/testi/home.md).</p>
 
 Il primo incontro non si paga.
 
 Maurizio
-
-Questo sito è un repo git di file markdown, costruito con Hugo.
