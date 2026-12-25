@@ -11,7 +11,7 @@ enableQuicklink = true
 fingerprintAlgorithm = "sha256"
 
 [header]
-  layout = "basic"
+  layout = "hybrid"
   showTitle = true
 
 [footer]

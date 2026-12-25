@@ -286,10 +286,24 @@ figure.foto-profilo img {
   column-gap: clamp(24px, 3.4vw, 46px);
   row-gap: clamp(28px, 3vw, 40px);
   margin: 0 0 28px;
+  counter-reset: situa;
 }
 
 .situazione {
   min-width: 0;
+  counter-increment: situa;
+}
+
+.prose .situazione h3::before {
+  content: counter(situa, decimal-leading-zero);
+  display: block;
+  font-family: var(--mono);
+  font-size: clamp(36px, 3.6vw, 52px);
+  line-height: 1;
+  letter-spacing: -.02em;
+  font-weight: 400;
+  color: var(--accent);
+  margin: 0 0 12px;
 }
 
 .prose .situazione h3 {
@@ -325,6 +339,12 @@ figure.foto-profilo img {
   :root {
     --pad: 24px;
     --gap: 64px;
+  }
+
+  /* intestazione compatta a risoluzione stretta (sotto 640 c'è l'hamburger del tema) */
+  header {
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
   }
 
   .banda.hero h1 {
