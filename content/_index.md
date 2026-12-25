@@ -22,9 +22,9 @@ responsabile della trasformazione digitale: venticinque anni, dal 2001, quasi tu
 
 ## Ti riconosci in una di queste?
 
-Perché l'AI aiuti davvero serve altro: un processo scritto che altri sanno seguire, una regola su cosa entra
-negli strumenti, un riferimento per misurare, una prova che resta. Sono le quattro cose che porto al
-tavolo.
+Perché l'AI dia risultati tangibili servono quattro cose: un processo scritto che l'ultimo arrivato sappia
+seguire, una regola su quali strumenti usare e con quali dati, un numero preso prima per misurare l'impatto,
+sperimentare in prima persona nel lavoro quotidiano. Sono le quattro cose che porto al tavolo.
 
 <div class="situazioni">
 
@@ -32,12 +32,12 @@ tavolo.
 
 ### Il modo di lavorare sta nella testa delle persone
 
-Ognuno ha la sua scorciatoia: un prompt, un file, una copia del foglio. Funziona per una persona sola e non è
-scritta da nessuna parte. Se quella persona va in ferie il lavoro si ferma, se va via si perde.
+Ognuno ha la sua scorciatoia: un prompt, un file, un foglio Excel copiato e ritoccato a mano. Funziona per
+una persona sola e non è scritta da nessuna parte. Se quella persona va in ferie il lavoro si ferma, se va via si perde.
 
 <p class="etichetta">Da dove si parte</p>
 
-Far raccontare il processo a chi lo fa, e ridurlo a una pagina che un altro sappia seguire.
+Far raccontare il processo a chi ci lavora dentro, e ridurlo a una pagina che un altro sappia seguire.
 
 </div>
 
@@ -78,8 +78,8 @@ modo di prima.
 
 <p class="etichetta">Da dove si parte</p>
 
-Scegliere una prova piccola ma vera, un preventivo o un verbale o un report, fatta da chi quel lavoro lo fa
-tutti i giorni. Al secondo incontro si riparte da com'è andata.
+Scegliere una prova piccola ma vera, un preventivo o un verbale o un report, fatta da chi quel lavoro lo esegue
+ogni giorno. Al secondo incontro si riparte da com'è andata.
 
 </div>
 
@@ -89,13 +89,14 @@ Quattro situazioni, un metodo.
 
 ## Perché faccio questo lavoro
 
-Nel 2025, in uno dei miei ultimi lavori, un software su misura, costruito dentro l'azienda: potente, pieno di
-funzioni, cresciuto per anni richiesta dopo richiesta. Chi chiedeva aveva una responsabilità e una visione, e
-chiedere era il suo lavoro. Chi doveva usarlo aveva il lavoro da portare avanti.
+Nel 2025, in uno dei miei ultimi lavori, un software costruito in azienda, su misura per l'azienda: potente,
+pieno di funzioni, cresciuto per anni richiesta dopo richiesta. Chi dettava le funzioni da creare aveva una
+responsabilità e una visione, e chiedere era il suo lavoro. Chi doveva usarlo aveva il lavoro da portare
+avanti.
 
 Lo usava a pieno una minoranza delle persone.
 
-La colpa non serve a nessuno. Il punto era capire, prima di costruirlo, come lavora chi lo userà; da lì si
+Cercare colpevoli non serve a nessuno. Il punto era capire, prima di costruirlo, come lavora chi lo userà; da lì si
 sceglie cosa costruire, chi cambia abitudini e con quale supporto. È da lì che viene la frase qui sopra.
 
 I risultati sono nei [casi](/casi/): [Un software potente, usato da pochi](/casi/adozione-software/) e
