@@ -24,7 +24,7 @@ responsabile della trasformazione digitale: venticinque anni, dal 2001, quasi tu
 
 Perché l'AI dia risultati tangibili servono quattro cose: un processo scritto che l'ultimo arrivato sappia
 seguire, una regola su quali strumenti usare e con quali dati, un numero preso prima per misurare l'impatto,
-sperimentare in prima persona nel lavoro quotidiano. Sono le quattro cose che porto al tavolo.
+una prova vera fatta da chi quel lavoro lo esegue ogni giorno. Sono le quattro cose che porto al tavolo.
 
 <div class="situazioni">
 
@@ -97,7 +97,8 @@ avanti.
 Lo usava a pieno una minoranza delle persone.
 
 Cercare colpevoli non serve a nessuno. Il punto era capire, prima di costruirlo, come lavora chi lo userà; da lì si
-sceglie cosa costruire, chi cambia abitudini e con quale supporto. È da lì che viene la frase qui sopra.
+sceglie cosa costruire, chi cambia abitudini e con quale supporto. Da storie come questa viene la frase in cima
+alla pagina.
 
 I risultati sono nei [casi](/casi/): [Un software potente, usato da pochi](/casi/adozione-software/) e
 [Dove l'AI entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/).
@@ -116,6 +117,8 @@ nessuno ha ancora chiesto a chi ci lavora dentro cosa gli manca.
 Due cose valgono per ogni incarico. La prima: lo prendo se ho il mandato di cambiare la cosa di cui
 rispondo. Per questo ho detto no a ruoli da IT Manager e da CTO: quei titoli difendono, non propongono. La
 seconda: non costruisco niente che regga solo finché ci sono io a guardarlo.
+
+Ho lavorato in Abstract, 20tab e WEP; tra i clienti GS1, ECMWF, ENEA, l'Università di Bologna e Luxottica.
 
 ## Scrivimi
 
