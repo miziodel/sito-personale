@@ -18,14 +18,19 @@ scritto cosa si può fare e cosa no. Nessuno aveva scelto dove cominciare.
 3. Strumenti ufficiali: licenze aziendali al posto degli account personali.
 4. Power User: persone che provano per prime, in reparti diversi, e passano il metodo ai colleghi.
 5. Casi d'uso: un elenco di candidati, scelto con un punteggio (impatto, confidenza, facilità). Da lì
-   sono partiti i primi due: il consulente digitale, un plugin che fa una domanda per volta, e la posa
-   di prese e comandi da planimetria in Revit.
+   è partito il primo caso: la posa di prese e comandi da planimetria in Revit.
+
+In più, sullo sviluppo software, affianco il reparto IT: ricognizione del codice e una pipeline a otto
+stadi per lo sviluppo assistito dall'AI.
+
+Uso gli stessi strumenti sul mio lavoro: VS Code con Cline per sviluppare con l'AI da febbraio 2025;
+Google Antigravity da novembre 2025, anche per il mio secondo cervello; Hermes Agent, assistente a tutto
+tondo, da agosto 2026.
 
 ## I numeri
 
 | Prima | Dopo |
 |---|---|
-| Confronto fra un documento Word e un foglio Excel: voci senza tag, righe d'esempio rimaste, differenze fra fogli. Circa 2 ore stimate a mano | Circa 10 minuti con il plugin consulente digitale, che fa una domanda per volta e indica i dati da oscurare. Limite: le voci senza tag non sono state capite |
 | Posa in CAD di prese e comandi da planimetria: ore di lavoro manuale per centinaia di operazioni | Il plugin Claude che sto sviluppando posiziona comandi e prese in base a regole di commessa: minuti di verifica di quanto fatto, invece delle ore di operazioni manuali |
 | Nessuna regola scritta per l'AI | Una policy di dieci pagine, distribuita a tutti |
 
@@ -42,8 +47,7 @@ review finale, chiesto ai Power User che i casi li eseguono.
 
 ## Dove siamo
 
-Due casi caldi: il consulente digitale, un plugin che fa una domanda per volta, e la posa di prese e
-comandi da planimetria, con l'impostazione validata il 22 dicembre.
+Il caso caldo è la posa di prese e comandi da planimetria, con l'impostazione validata il 22 dicembre.
 
 Dietro c'è un backlog di casi d'uso: il RAG sulle commesse, il binding EBO, il cruscotto delle commesse,
 il Modbus. La ripresa è a gennaio.
