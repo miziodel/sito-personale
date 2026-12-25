@@ -16,10 +16,12 @@ preventivazione.
 
 ## I numeri
 
-| Prima | Dopo | Da dove viene |
-|---|---|---|
-| Uso pieno di una minoranza delle persone | Tre owner formati | dichiarato dal committente |
-| Sito con costo di acquisizione alto | Costo in calo | dichiarato dal committente |
+| Prima | Dopo |
+|---|---|
+| Uso pieno di una minoranza delle persone | Tre owner formati |
+| Sito con costo di acquisizione alto | Costo in calo |
+
+Numeri dichiarati dal committente.
 
 ## Cosa non ha funzionato
 

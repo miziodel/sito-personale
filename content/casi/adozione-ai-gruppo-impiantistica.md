@@ -6,8 +6,9 @@ date: 2026-12-25
 ## Il problema
 
 Un gruppo di impiantistica e servizi, più aziende su uffici tecnici e commerciali che lavorano sulle
-stesse commesse. L'AI entra da sola: qualcuno compra una licenza personale, prova un prompt, incolla un
-contratto. Nessuno ha scritto cosa si può fare e cosa no. Nessuno ha scelto dove cominciare.
+stesse commesse. Chi aveva già provato l'AI usava un account personale, senza dirlo a nessuno. Gli altri
+aspettavano istruzioni. Nessuno aveva scritto cosa si può fare e cosa no. Nessuno aveva scelto dove
+cominciare.
 
 ## Cosa ho fatto
 
@@ -17,25 +18,30 @@ contratto. Nessuno ha scritto cosa si può fare e cosa no. Nessuno ha scelto dov
 3. Strumenti ufficiali: licenze aziendali al posto degli account personali.
 4. Power User: persone che provano per prime, in reparti diversi, e passano il metodo ai colleghi.
 5. Casi d'uso: un elenco di candidati, scelto con un punteggio (impatto, confidenza, facilità). Da lì
-   sono partiti i primi due casi.
+   sono partiti i primi due: il consulente digitale, un plugin che fa una domanda per volta, e la posa
+   di prese e comandi da planimetria in Revit.
 
 ## I numeri
 
-| Prima | Dopo | Da dove viene |
-|---|---|---|
-| Confronto di due documenti a mano, circa 2 ore stimate | Circa 10 minuti con un plugin, in un caso solo | dichiarato dalla persona che l'ha fatto |
-| Posa di prese e comandi a mano, circa 30 minuti stimati | Una demo con 21 comandi e 49 prese in anteprima | dichiarato, su un modello di prova |
-| Nessuna regola scritta per l'AI | Una policy di dieci pagine, distribuita a tutti | dichiarato dal committente |
+| Prima | Dopo |
+|---|---|
+| Confronto fra un documento Word e un foglio Excel: voci senza tag, righe d'esempio rimaste, differenze fra fogli. Circa 2 ore stimate a mano | Circa 10 minuti con il plugin consulente digitale, che fa una domanda per volta e indica i dati da oscurare. Limite: le voci senza tag non sono state capite |
+| Posa in CAD di prese e comandi da planimetria: ore di lavoro manuale per locale | Il plugin posiziona nell'anteprima, 21 comandi e 49 prese su un locale di prova; minuti di verifica di quello che ha fatto il modello |
+| Nessuna regola scritta per l'AI | Una policy di dieci pagine, distribuita a tutti |
+
+Numeri dichiarati: la policy dal committente, i tempi dalle persone che hanno fatto le prove. Nessuno
+è misurato.
 
 ## Cosa non ha funzionato
 
-La formazione in plenaria: una giornata con tutti, il lavoro a coppie non ha tenuto, si è tornati alla
-lezione. La risposta non è stato un altro corso: una prova su un documento vero, la settimana dopo.
+La formazione in plenaria ha sensibilizzato, ma il lavoro a coppie è saltato: c'era troppa poca
+consapevolezza per farlo. Si è andati avanti con sessioni verticali, gruppi più piccoli e temi specifici.
 
 Il primo esperimento grosso si è fermato su un archivio di commessa enorme, e nessuno sapeva dire se le
 risposte erano giuste. Si è ripartiti da commesse piccole e da domande con la risposta attesa.
 
-La misura: per mesi nessun numero per dire se l'AI faceva risparmiare tempo. Si parte dalla prossima prova.
+La misura: per mesi nessun numero per dire se l'AI faceva risparmiare tempo. Si riparte con un survey di
+review finale, chiesto ai Power User che i casi li eseguono.
 
 ## Dove siamo
 

@@ -15,9 +15,11 @@ sostituito come coach del team.
 
 ## I numeri
 
-| Prima | Dopo | Da dove viene |
-|---|---|---|
-| Team guidato da un coach esterno | Team che lavora come product team | dichiarato dal committente |
+| Prima | Dopo |
+|---|---|
+| Team guidato da un coach esterno | Team che lavora come product team |
+
+Numeri dichiarati dal committente.
 
 ## Cosa non ha funzionato
 

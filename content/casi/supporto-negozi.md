@@ -15,11 +15,13 @@ nei negozi, debug con i software gestionali esterni, un team per sviluppo, evolu
 
 ## I numeri
 
-| Prima | Dopo | Da dove viene |
-|---|---|---|
-| 4 persone | Oltre 20 persone | dichiarato dal committente |
-| Prototipo | Centinaia di negozi | dichiarato dal committente |
-| Nessun supporto | Supporto da zero | dichiarato dal committente |
+| Prima | Dopo |
+|---|---|
+| 4 persone | Oltre 20 persone |
+| Prototipo | Centinaia di negozi |
+| Nessun supporto | Supporto da zero |
+
+Numeri dichiarati dal committente.
 
 ## Cosa non ha funzionato
 
