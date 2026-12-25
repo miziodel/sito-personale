@@ -98,7 +98,8 @@ Lo usava a pieno una minoranza delle persone.
 La colpa non serve a nessuno. Il punto era capire, prima di costruirlo, come lavora chi lo userà; da lì si
 sceglie cosa costruire, chi cambia abitudini e con quale supporto. È da lì che viene la frase qui sopra.
 
-I risultati sono nei [casi](/casi/): il primo è [Un software potente, usato da pochi](/casi/adozione-software/).
+I risultati sono nei [casi](/casi/): [Un software potente, usato da pochi](/casi/adozione-software/) e
+[Dove l'AI entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/).
 
 ## Come lavoro
 
