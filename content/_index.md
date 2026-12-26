@@ -16,7 +16,7 @@ Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io
 processi, il software e le persone.
 
 Ingegnere di formazione, sono stato sviluppatore, poi project manager, poi product owner, infine
-responsabile della trasformazione digitale. Venticinque anni di lavoro, dal 2001. Dal 2006 lavoro a
+responsabile della trasformazione digitale. Ventisei anni di esperienza, dal 2000. Dal 2006 lavoro a
 distanza con team distribuiti.
 
 </div>
@@ -91,7 +91,7 @@ Quattro situazioni, un metodo.
 
 ## Perché faccio questo lavoro
 
-Nel 2025, in uno dei miei ultimi incarichi, ho visto un software costruito in azienda, su misura: potente,
+Nel 2024, in uno dei miei ultimi incarichi, ho visto un software costruito in azienda, su misura: potente,
 pieno di funzioni, cresciuto richiesta dopo richiesta. Chi decideva cosa sviluppare aveva una responsabilità
 e una visione, e chiedere era il suo ruolo. Chi doveva usarlo aveva il lavoro da portare avanti.
 
