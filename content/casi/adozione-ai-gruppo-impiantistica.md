@@ -1,7 +1,7 @@
 ---
 title: "Dove l'AI entra in un gruppo di impiantistica"
 date: 2026-12-25
-etichetta: "Caso · 2026 · gruppo di impiantistica"
+etichetta: "2026 · gruppo di impiantistica"
 tesi: "Una policy, le licenze, un caso: il metodo in un gruppo di impiantistica e servizi."
 prove:
   - voce: "Posa da planimetria"
