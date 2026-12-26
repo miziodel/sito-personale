@@ -181,6 +181,76 @@ header nav ul button:hover {
   max-width: none;
 }
 
+/* testata dei casi (prototipo C4, 2026-12-25): banda sabbia, etichetta, titolo, tesi, prove */
+.banda.caso {
+  background: var(--warm);
+  color: var(--band-fg);
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: clamp(44px, 6vw, 88px) max(var(--pad), calc((100vw - var(--col)) / 2)) clamp(40px, 5.5vw, 76px);
+  margin-bottom: var(--gap);
+}
+
+.banda.caso .etichetta {
+  color: var(--accent-band);
+  letter-spacing: .12em;
+  margin: 0 0 clamp(18px, 2.6vw, 30px);
+}
+
+.banda.caso h1 {
+  text-transform: uppercase;
+  font-size: clamp(29px, 5.2vw, 78px);
+  line-height: .94;
+  letter-spacing: -.025em;
+  font-weight: 500;
+  margin: 0 0 26px;
+  max-width: 20ch;
+  color: var(--band-fg);
+}
+
+.banda.caso .tesi {
+  max-width: 40ch;
+  margin: 0 0 clamp(26px, 3.4vw, 44px);
+  color: var(--band-fg);
+  font-size: calc(var(--corpo) + 1px);
+}
+
+.banda.caso .prove {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 34px);
+  border-top: 1px solid rgba(14, 16, 18, .18);
+  padding-top: 20px;
+  margin: 0;
+}
+
+.banda.caso .prova {
+  margin: 0;
+}
+
+.banda.caso .prova .voce {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--band-muted);
+  display: block;
+  margin-bottom: 7px;
+}
+
+.banda.caso .prova .valore {
+  display: block;
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--accent-band);
+}
+
+.banda.caso .prova .valore .da {
+  color: var(--band-muted);
+  font-weight: 400;
+}
+
 .prose h1 {
   font-size: clamp(34px, 6vw, 72px);
   line-height: 1.04;
@@ -357,6 +427,14 @@ figure.foto-profilo img {
 
   .banda.hero h1 {
     font-size: clamp(29px, 9vw, 60px);
+  }
+
+  .banda.caso h1 {
+    font-size: clamp(29px, 9vw, 56px);
+  }
+
+  .banda.caso .prove {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   figure.foto-profilo {
