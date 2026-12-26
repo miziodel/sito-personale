@@ -32,6 +32,7 @@ tondo, da agosto 2026.
 | Prima | Dopo |
 |---|---|
 | Posa in CAD di prese e comandi da planimetria: ore di lavoro manuale per centinaia di operazioni | Il plugin Claude che sto sviluppando posiziona comandi e prese in base a regole di commessa: minuti di verifica di quanto fatto, invece delle ore di operazioni manuali |
+| Chi provava usava un account personale; gli altri, nessuno strumento | Licenze aziendali per chi lavora |
 | Nessuna regola scritta per l'AI | Una policy di dieci pagine, distribuita a tutti |
 
 ## Cosa non ha funzionato
@@ -51,5 +52,7 @@ Il caso caldo è la posa di prese e comandi da planimetria, con l'impostazione v
 
 Dietro c'è un backlog di casi d'uso: il RAG sulle commesse, il binding EBO, il cruscotto delle commesse,
 il Modbus. La ripresa è a gennaio.
+
+Sto formando una persona del team IT, perché i casi d'uso vadano avanti anche senza di me.
 
 <p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>
