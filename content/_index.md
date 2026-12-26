@@ -48,8 +48,8 @@ Far raccontare il processo a chi ci lavora dentro, e ridurlo a una pagina che un
 ### Nessuno ha deciso quali dati possono entrare negli strumenti AI
 
 Capita di vedere contratti, listini ed email dei clienti incollati negli strumenti AI, perché è comodo.
-Nessuno ha deciso cosa può uscire dall'azienda: quale documento, verso quale strumento AI, con quale regola,
-e chi risponde se esce.
+Manca una regola su cosa può uscire dall'azienda: quale documento, verso quale strumento AI, con quale
+criterio, e chi risponde se esce.
 
 <p class="etichetta">Da dove si parte</p>
 
@@ -75,8 +75,8 @@ non lo usa cosa lo ferma.
 
 ### La formazione è finita e non è rimasto niente
 
-Una giornata, un corso, qualche appunto. Nessuno ha provato a rifarlo sul lavoro vero, quindi si torna al
-modo di prima.
+Una giornata, un corso, qualche appunto. Nessuno ha provato a rifarlo su un'attività vera, e dopo una
+settimana non cambia nulla.
 
 <p class="etichetta">Da dove si parte</p>
 
@@ -91,10 +91,9 @@ Quattro situazioni, un metodo.
 
 ## Perché faccio questo lavoro
 
-Nel 2025, in uno dei miei ultimi lavori, ho visto un software costruito in azienda, su misura: potente,
-pieno di funzioni, cresciuto richiesta dopo richiesta. Chi dettava le funzioni da creare aveva una
-responsabilità e una visione, e chiedere era il suo lavoro. Chi doveva usarlo aveva il lavoro da portare
-avanti.
+Nel 2025, in uno dei miei ultimi incarichi, ho visto un software costruito in azienda, su misura: potente,
+pieno di funzioni, cresciuto richiesta dopo richiesta. Chi decideva cosa sviluppare aveva una responsabilità
+e una visione, e chiedere era il suo ruolo. Chi doveva usarlo aveva il lavoro da portare avanti.
 
 Lo usava a pieno una minoranza delle persone.
 
@@ -109,7 +108,7 @@ entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/).
 
 1. Raccolgo gli obiettivi strategici da chi decide in azienda.
 2. Faccio raccontare il processo alle persone che ci lavorano ogni giorno e lo disegno con loro.
-3. Aggancio al processo bisogni, problemi e desideri segnalati da chi ci lavora.
+3. Aggancio a quel disegno bisogni, problemi e desideri emersi.
 4. Guido la costruzione di una roadmap che risponde a quelle opportunità, un passo alla volta.
 5. Metto l'adozione dentro il piano operativo, con una persona che se ne prende cura ogni giorno.
 
@@ -124,7 +123,7 @@ Ho lavorato in Abstract, 20tab e WEP; tra i clienti GS1, ECMWF, ENEA, l'Universi
 
 ## Confrontiamoci su un caso
 
-Se vuoi accelerare con l'AI, rispondimi con due righe: chi ha chiesto l'AI in azienda, e chi la usa ogni
+Se vuoi accelerare con l'AI, rispondimi con due righe: chi l'ha chiesta in azienda, e chi la usa ogni
 giorno. Da lì si capisce dove intervenire.
 
 [maurizio.delmonte@gmail.com](mailto:maurizio.delmonte@gmail.com)
