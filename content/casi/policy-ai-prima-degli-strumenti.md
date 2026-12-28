@@ -1,6 +1,7 @@
 ---
 title: "Una policy AI, prima degli strumenti"
 date: 2026-12-26
+description: "«Da dove si comincia, con l'AI?» Si parte da una policy: cosa si può fare, quali strumenti sono approvati, chi decide. Poi il resto."
 etichetta: "2025 · WEP"
 tesi: "La policy AI scritta per WEP, da zero e allineata ad AI Act e legge 132/2025: limiti, strumenti ammessi, e il primo invito a usarli."
 prove:

@@ -1,0 +1,55 @@
+{{- $name := .Site.Language.Params.Author.name -}}
+{{- $headline := .Site.Language.Params.Author.headline -}}
+{{- $home := site.Home.Permalink -}}
+{{- $personId := printf "%s#person" $home -}}
+{{- $sameAs := slice "https://www.linkedin.com/in/mdelmonte/" -}}
+{{- if .IsHome -}}
+  {{- $person := dict
+    "@context" "https://schema.org"
+    "@type" "Person"
+    "@id" $personId
+    "name" $name
+    "url" $home
+    "jobTitle" $headline
+    "sameAs" $sameAs
+  -}}
+  {{- $website := dict
+    "@context" "https://schema.org"
+    "@type" "WebSite"
+    "@id" $home
+    "name" site.Title
+    "url" $home
+    "description" site.Params.description
+    "inLanguage" .Site.Language.Locale
+    "publisher" (dict "@id" $personId)
+  -}}
+  <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
+{{- else if .IsPage -}}
+  {{- $article := dict
+    "@context" "https://schema.org"
+    "@type" "Article"
+    "headline" .Title
+    "name" .Title
+    "url" .Permalink
+    "inLanguage" .Site.Language.Locale
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+    "author" (dict "@type" "Person" "@id" $personId "name" $name "url" $home "sameAs" $sameAs)
+  -}}
+  {{- with .Description }}{{ $article = merge $article (dict "description" .) }}{{ end -}}
+  {{- with .PublishDate }}{{ $article = merge $article (dict "datePublished" (.Format "2006-01-02T15:04:05-07:00")) }}{{ end -}}
+  {{- with .Lastmod }}{{ $article = merge $article (dict "dateModified" (.Format "2006-01-02T15:04:05-07:00")) }}{{ end -}}
+  {{- $section := .Section -}}
+  {{- with $section }}{{ with site.GetPage . }}{{ $article = merge $article (dict "articleSection" .Title) }}{{ end }}{{ end -}}
+  {{- $items := slice (dict "@type" "ListItem" "position" 1 "name" site.Title "item" $home) -}}
+  {{- $pos := 2 -}}
+  {{- $parent := .Parent -}}
+  {{- if and $parent (not $parent.IsHome) -}}
+    {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" $parent.Title "item" $parent.Permalink) -}}
+    {{- $pos = add $pos 1 -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" .Permalink) -}}
+  {{- $crumb := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items -}}
+  <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+  <script type="application/ld+json">{{ $crumb | jsonify | safeJS }}</script>
+{{- end -}}

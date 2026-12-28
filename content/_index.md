@@ -1,5 +1,6 @@
 ---
 title: ""
+description: "Maurizio Delmonte, facilitatore AI. Sviluppatore, product owner e responsabile della trasformazione digitale: aiuto le aziende a usare l'AI ogni giorno."
 ---
 
 <div class="banda hero">

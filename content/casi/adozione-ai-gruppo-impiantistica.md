@@ -1,6 +1,7 @@
 ---
 title: "Dove l'AI entra in un gruppo di impiantistica"
 date: 2026-12-25
+description: "Un gruppo di impiantistica e servizi: policy AI di dieci pagine, power user, un primo caso dalla posa manuale ai minuti di verifica."
 etichetta: "2026 · gruppo di impiantistica"
 tesi: "Una policy, le licenze, un caso: il metodo in un gruppo di impiantistica e servizi."
 prove:

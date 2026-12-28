@@ -1,6 +1,7 @@
 ---
 title: "Da quattro persone a centinaia di negozi"
 date: 2026-11-28
+description: "Da un prototipo con quattro persone a centinaia di negozi: formazione degli utenti, supporto da zero e integrazioni con i software gestionali esterni."
 ---
 
 ## Il problema

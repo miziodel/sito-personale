@@ -1,6 +1,7 @@
 ---
 title: "Da product owner ad agile coach"
 date: 2026-11-28
+description: "Da product owner ad agile coach: un team di prodotto che puntava alla perfezione del software, non al valore percepito dal cliente."
 ---
 
 ## Il problema

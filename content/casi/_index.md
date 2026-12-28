@@ -1,6 +1,7 @@
 ---
 title: "Casi"
 layout: "single"
+description: "Casi aziendali: il problema, cosa ho fatto, i numeri e cosa non ha funzionato."
 ---
 
 Cinque casi. Ognuno con il problema, cosa ho fatto, i numeri e cosa non ha funzionato.

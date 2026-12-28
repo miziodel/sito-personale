@@ -4,6 +4,7 @@ defaultContentLanguage = "it"
 title = "Maurizio Delmonte"
 theme = "congo"
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 summaryLength = 0
 
 [pagination]

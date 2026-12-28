@@ -1,5 +1,6 @@
 ---
 title: "Come si arriva al prezzo"
+description: "Come si arriva al prezzo: prima si capisce il lavoro, chi decide e dove si blocca; poi la proposta. Il primo passo è una prova in azienda."
 ---
 
 Un incarico non ha un listino. La cifra viene dal lavoro: quali processi, quante persone, per quanto tempo.

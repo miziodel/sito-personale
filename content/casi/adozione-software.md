@@ -1,6 +1,7 @@
 ---
 title: "Un software potente, usato da pochi"
 date: 2026-11-28
+description: "Un software ricco di funzioni, usato a pieno da una minoranza delle persone. Tre owner formati e cultura di prodotto diffusa: nessuno aveva progettato l'adozione."
 ---
 
 ## Il problema
