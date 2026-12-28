@@ -8,12 +8,13 @@ title: ""
 
 # L'AI funziona meglio quando chi decide e chi la usa si parlano prima di introdurla.
 
-<figure class="foto-profilo">
-  <img src="/img/maurizio-ritratto.png" alt="Maurizio Delmonte" width="120" height="150">
-</figure>
-
 Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io sto nel mezzo, con i
 processi, il software e le persone.
+
+<figure class="foto-profilo">
+  <img class="foto-poster" src="/img/maurizio-poster.jpg" alt="Maurizio Delmonte" width="640" height="360">
+  <img class="foto-gif" src="/img/maurizio.gif" alt="" width="640" height="360" hidden>
+</figure>
 
 Ingegnere di formazione, sono stato sviluppatore, poi project manager, poi product owner, infine
 responsabile della trasformazione digitale. Ventisei anni di esperienza, dal 2000. Dal 2006 lavoro a

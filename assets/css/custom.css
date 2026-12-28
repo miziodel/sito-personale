@@ -346,7 +346,7 @@ article > header {
 
 figure.foto-profilo {
   float: right;
-  width: 120px;
+  width: 240px;
   margin: 0 0 24px 32px;
 }
 
@@ -356,6 +356,10 @@ figure.foto-profilo img {
   height: auto;
   filter: grayscale(1);
   border-radius: 0;
+}
+
+figure.foto-profilo [hidden] {
+  display: none;
 }
 
 .situazioni {
@@ -439,7 +443,7 @@ figure.foto-profilo img {
 
   figure.foto-profilo {
     float: none;
-    width: 120px;
+    width: 240px;
     margin: 0 0 24px 0;
   }
 }

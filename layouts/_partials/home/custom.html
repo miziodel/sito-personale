@@ -1,3 +1,15 @@
 <article class="prose">
   <section>{{ .Content | emojify }}</section>
 </article>
+<script>
+(function () {
+  var p = document.querySelector('.foto-profilo .foto-poster');
+  var g = document.querySelector('.foto-profilo .foto-gif');
+  if (!p || !g) return;
+  function show() { g.hidden = false; p.hidden = true; }
+  function fail() { g.remove(); }
+  if (g.complete && g.naturalWidth) { show(); return; }
+  g.addEventListener('load', show, { once: true });
+  g.addEventListener('error', fail, { once: true });
+})();
+</script>
