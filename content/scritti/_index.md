@@ -1,6 +1,7 @@
 ---
 title: "Scritti"
 layout: "single"
+draft: true
 ---
 
 Articoli già pubblicati. La raccolta è in preparazione.

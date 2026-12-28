@@ -1,6 +1,7 @@
 ---
 title: "Sei cose che ho fatto"
 date: 2026-11-28
+draft: true
 ---
 
 Queste sono prove di metodo, non casi aziendali. Stanno qui, non in prima pagina.
