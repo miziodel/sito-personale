@@ -2,6 +2,8 @@ colorScheme = "personal"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
+images = ["/img/og.png"]
+
 enableSearch = false
 enableCodeCopy = true
 enableImageLazyLoading = true
