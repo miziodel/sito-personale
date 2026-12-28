@@ -346,7 +346,8 @@ article > header {
 
 figure.foto-profilo {
   float: right;
-  width: 240px;
+  width: 360px;
+  max-width: 100%;
   margin: 0 0 24px 32px;
 }
 
@@ -443,7 +444,8 @@ figure.foto-profilo [hidden] {
 
   figure.foto-profilo {
     float: none;
-    width: 240px;
+    width: 360px;
+    max-width: 100%;
     margin: 0 0 24px 0;
   }
 }
