@@ -20,10 +20,13 @@ Se preferisci, mandami le tue risposte in un vocale!
 
 ## Le tre domande
 
-Guarda la [home](/) per dieci secondi e rispondi a queste:
+Guarda la <a href="/" target="_blank" rel="noopener">home</a> per dieci secondi e rispondi a questa:
 
-1. Dopo aver osservato la home per dieci secondi, che mestiere fa Maurizio?
-2. Dopo aver letto con più calma, cosa compreresti, e a chi lo diresti?
+1. Dopo dieci secondi, che mestiere fa Maurizio?
+
+Poi torna alla <a href="/" target="_blank" rel="noopener">home</a>, leggi tutto con più calma e infine rispondi:
+
+2. Cosa compreresti, e a chi lo diresti?
 3. Cosa non ti convince?
 
 E se trovi degli errori, segnalameli: pagina, testo esatto da cambiare, che problema è, testo corretto se lo sai.
@@ -52,9 +55,10 @@ Poi chiedimi di aprire https://mauriziodelmonte.it in una finestra e di scrivert
 
 Quando ti scrivo «aperto», chiedimi di guardare la home per dieci secondi soltanto. 
 Poi fammi la prima domanda, senza suggerimenti:
-1. Dopo dieci secondi, che mestiere fa Maurizio?
+1. Che mestiere fa Maurizio?
 
-Poi fammi le altre due domande una alla volta, nell'ordine, senza suggerimenti:
+Poi invitami a scoprire il sito con più calma.
+Poi fammi altre due domande una alla volta, nell'ordine, senza suggerimenti:
 2. Cosa compreresti, e a chi lo diresti?
 3. Cosa non ti convince?
 
