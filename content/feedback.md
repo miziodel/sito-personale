@@ -6,12 +6,30 @@ build:
   list: never
 ---
 
-Grazie di dedicarmi dieci minuti: mi aiuti a migliorare il sito. Guarda la home, poi rispondi a tre
-domande e, se trovi errori, segnalali. Per la prima domanda basta la prima impressione: dieci secondi.
+Grazie che dedichi dieci minuti al mio sito! Mi serve il tuo occhio: guarda la home, dimmi cosa
+capisci al volo, cosa compreresti e cosa non ti convince. Se trovi un refuso o un link rotto,
+segnalalo. Non essere gentile: le critiche mi fanno migliorare, i complimenti no.
 
-Se usi un assistente AI (ChatGPT, Claude, Gemini, Copilot: uno qualunque), copia il testo qui sotto
-e incollalo nella chat. L'assistente ti fa le domande e mette tutto in un blocco da copiare. Il sito
-lo guardi tu: l'assistente non lo apre e non corregge quello che dici.
+Mandami il blocco su WhatsApp o Telegram, oppure per email a
+[maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it?subject=Parere%20sul%20sito%20personale)
+con oggetto «Parere sul sito personale». Basta copiare e incollare.
+
+## Le tre domande
+
+Guarda la home per dieci secondi, non di più, e rispondi a queste:
+
+1. Dopo dieci secondi, che mestiere fa Maurizio?
+2. Cosa compreresti, e a chi lo diresti?
+3. Cosa non ti convince?
+
+E per un errore: pagina, testo esatto da cambiare, che problema è, testo corretto se lo sai.
+
+## Per i più smanettoni: il prompt
+
+Se usi un assistente AI (ChatGPT, Claude, Gemini, Copilot: uno qualunque), questa è la sfida: copia
+il testo qui sotto, incollalo nella chat e lascia che sia lui a farti le domande, una alla volta.
+Alla fine ti scrive un blocco pronto da copiare e mandare a me. Il sito lo guardi tu: l'assistente
+non lo apre e non corregge quello che dici.
 
 Se preferisci non scrivere, rispondi a voce: attiva la funzione voce dell'assistente (il pulsante del
 microfono o delle cuffie) e parla. Funziona dove l'assistente ha la voce, nelle app di ChatGPT,
@@ -43,16 +61,4 @@ Una riga di correzione per ogni problema che ho segnalato, zero se non ce ne son
 Chiudi con: «Copia questo blocco e mandalo a Maurizio su WhatsApp o Telegram, o per email a maurizio@mauriziodelmonte.it con oggetto Parere sul sito personale», e non aggiungere altro. Non invii niente tu. Non chiedermi dati personali, email o telefono. Se ti chiedo altro sul sito, dimmi che non lo hai aperto: lo guardo io.
 ````
 
-Se preferisci farlo senza assistente, guarda la home per dieci secondi e rispondi a queste tre domande:
-
-1. Dopo dieci secondi, che mestiere fa Maurizio?
-2. Cosa compreresti, e a chi lo diresti?
-3. Cosa non ti convince?
-
-E per un errore: pagina, testo esatto da cambiare, che problema è, testo corretto se lo sai.
-
-Mandami il blocco su WhatsApp o Telegram, oppure per email a
-[maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it?subject=Parere%20sul%20sito%20personale)
-con oggetto «Parere sul sito personale».
-
-GRAZIE!
+Grazie sul serio. Dieci minuti del tuo tempo valgono più di un mese di riletture fatte da me.
