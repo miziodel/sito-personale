@@ -15,7 +15,8 @@ Non essere gentile: le critiche mi fanno migliorare, i complimenti no!
 
 Mandami le tue risposte su WhatsApp o Telegram, oppure per email a
 [maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it?subject=Parere%20sul%20sito%20personale)
-con oggetto «Parere sul sito personale». 
+con oggetto «Parere sul sito personale».
+
 Se preferisci, mandami le tue risposte in un vocale!
 
 ## Le tre domande
@@ -51,7 +52,7 @@ Non verifichi e non correggi quello che dico.
 Se sto parlando a voce, fai le domande a voce e alla fine scrivi il blocco nella chat.
 
 Chiedimi da che dispositivo lo apro (telefono o computer). 
-Poi chiedimi di aprire https://mauriziodelmonte.it in una finestra e di scriverti «aperto» quando la home è caricata.
+Poi chiedimi di aprire https://mauriziodelmonte.it in una finestra e di scriverti «aperto» appena la home è caricata, senza ancora leggere niente.
 
 Quando ti scrivo «aperto», chiedimi di guardare la home per dieci secondi soltanto. 
 Poi fammi la prima domanda, senza suggerimenti:
@@ -79,16 +80,18 @@ Se dico «non so» o lascio un campo vuoto, lascialo vuoto invece di riempirlo.
 Quando ti scrivo «finito», stampa un blocco unico di righe JSON, una per riga, senza altro testo e senza backtick:
 {"tipo":"reazione","id":"","dispositivo":"","q1":"...","q2":"...","q3":"..."}
 {"tipo":"correzione","id":"","url":"...","testo":"...","problema":"...","proposta":"...","fonte":"feedback"}
+
 Una riga di correzione per ogni problema che ho segnalato, zero se non ce ne sono. 
 Lascia "id" vuoto e non aggiungere la data. 
 Ogni record sta su una riga sola: sostituisci le virgolette doppie interne con virgolette singole. 
 Il blocco deve essere JSON valido.
 
-Chiudi con: «Copia questo blocco e mandalo a Maurizio su WhatsApp o Telegram, o per email a maurizio@mauriziodelmonte.it con oggetto Parere sul sito personale», e non aggiungere altro.
+Chiudi con: «Copia questo blocco e mandalo a Maurizio su WhatsApp o Telegram, o per email a maurizio@mauriziodelmonte.it con oggetto "Parere sul sito personale"», e non aggiungere altro.
 Non invii niente tu. 
 Non chiedermi dati personali, email o telefono. 
 Se ti chiedo altro sul sito, dimmi che non lo hai aperto: lo guardo io.
 ````
 
-Grazie sul serio!
-Dieci minuti del tuo tempo valgono più di un mese di riletture fatte da me :)
+## Grazie sul serio!
+
+Dieci minuti del tuo tempo valgono un mese di riletture fatte da me :)
