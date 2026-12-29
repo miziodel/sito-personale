@@ -1,4 +1,4 @@
-# sito-personale-prototipo
+# sito-personale
 
 Il sito personale di Maurizio Delmonte. Hugo + Congo (submodule), file markdown, sotto git.
 Questo e' il repo del sito pubblicabile: qui stanno i file che generano le pagine, non le decisioni.

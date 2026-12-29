@@ -2,6 +2,9 @@ colorScheme = "personal"
 defaultAppearance = "light"
 autoSwitchAppearance = false
 
+# Pre-lancio (2026-12-28): niente indicizzazione né agenti. Rimuovere alla pubblicazione.
+robots = "noindex, nofollow"
+
 images = ["/img/og.png"]
 
 enableSearch = false
