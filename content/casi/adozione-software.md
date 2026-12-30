@@ -1,7 +1,7 @@
 ---
 title: "Un software potente, usato da pochi"
 date: 2026-11-28
-description: "Dalla cultura che ha prodotto un software di operations senza adozione al nuovo sito adottato senza scossoni, e a tre owner formati."
+description: "Un software potente, usato da pochi: 2024. Dalla cultura che ha prodotto un software di operations senza adozione al nuovo sito adottato senza scossoni."
 etichetta: "2024"
 tesi: "Spostare la cultura di prodotto: dal software di operations usato a pieno da una minoranza al nuovo sito adottato senza scossoni, alle iniziative di digital transformation con l'adozione dalle prime fasi."
 prove:
@@ -10,8 +10,6 @@ prove:
     dopo: "tre owner formati"
   - voce: "Nuovo sito"
     dopo: "adottato da tutto lo staff interessato"
-  - voce: "Costo di acquisizione"
-    dopo: "in calo, dichiarato dal committente"
 ---
 
 ## Il problema
@@ -26,10 +24,11 @@ l'adozione.
 
 ## Cosa ho fatto
 
-Ho lavorato per spostare la cultura di prodotto. Il nuovo sito, rifatto da zero, è stato adottato da tutto
-lo staff interessato senza scossoni. È in produzione da settembre 2024, rilasciato su otto paesi entro
-giugno 2025. Ho seguito il deploy e lo sviluppo di strumenti interni, come il tool di preventivazione. In
-tutti i casi, progettare l'adozione dall'inizio ha portato risultati in poco tempo.
+Ho lavorato per spostare la cultura di prodotto. Il nuovo sito, rifatto da zero, è lo strumento di vendita
+principale: decine di sales ci fanno affidamento per offrire i prodotti migliori ai clienti. È stato
+adottato da tutto lo staff interessato senza scossoni. È in produzione da settembre 2024, rilasciato su
+otto paesi entro giugno 2025. Ho seguito il deploy e lo sviluppo di strumenti interni, come il tool di
+preventivazione. In tutti i casi, progettare l'adozione dall'inizio ha portato risultati in poco tempo.
 
 Ho formato tre owner: persone già dipendenti dell'azienda, estratte da altre mansioni e da altri uffici,
 senza background tecnico. La formazione è continuata da settembre 2023 alla fine dell'incarico, a settembre
