@@ -311,6 +311,7 @@ html.dark #menu-wrapper {
 
 .prose .banda.sezione h2::before {
   border-color: var(--accent-band);
+  top: -18px;
 }
 
 .prose .banda.sezione a {
@@ -327,8 +328,8 @@ html.dark #menu-wrapper {
 .prose .banda.sezione ol li {
   counter-increment: passo;
   display: grid;
-  grid-template-columns: 2.6em minmax(0, 1fr);
-  align-items: baseline;
+  grid-template-columns: 2.8em minmax(0, 1fr);
+  align-items: start;
   padding-left: 0;
 }
 
@@ -337,6 +338,7 @@ html.dark #menu-wrapper {
   font-family: var(--mono);
   font-size: 1.45em;
   line-height: 1;
+  margin-top: .18em;
   color: var(--accent-band);
 }
 
