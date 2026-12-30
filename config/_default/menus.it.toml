@@ -20,6 +20,11 @@
     action = "appearance"
 
 [[footer]]
+  name = "Home"
+  pageRef = "/"
+  weight = 5
+
+[[footer]]
   name = "Casi"
   pageRef = "casi"
   weight = 10
