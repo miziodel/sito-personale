@@ -30,7 +30,7 @@ architettura, budget e rischi.
 Ho costruito il canale di supporto da zero. Primo livello gestito dal cliente, secondo e terzo livello forniti dal team che guidavo,
 con un meccanismo impostato da me.
 
-Il supporto comprendeva formazione degli utenti nei negozi, debug dell'applicazione e delle integrazioni con i software gestionali esterni. Il team seguiva anche sviluppo, evoluzione e manutenzione.
+Il supporto comprendeva formazione degli utenti nei negozi, debug dell'applicazione e delle integrazioni con i software gestionali esterni. Il team seguiva sviluppo, evoluzione e manutenzione.
 
 ## I numeri
 

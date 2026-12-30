@@ -134,4 +134,4 @@ giorno. Da lì si capisce dove intervenire.
 
 [maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it)
 
-Maurizio
+A presto, <br/>Maurizio

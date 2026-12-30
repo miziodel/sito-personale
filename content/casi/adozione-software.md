@@ -4,12 +4,6 @@ date: 2026-11-28
 description: "Dalla cultura che ha prodotto un software di operations usato da una minoranza al nuovo sito, strumento di vendita principale, adottato da tutto lo staff."
 etichetta: "2024"
 tesi: "Spostare la cultura di prodotto: dal software di operations usato a pieno da una minoranza al nuovo sito adottato senza scossoni, alle iniziative di digital transformation con l'adozione dalle prime fasi."
-prove:
-  - voce: "Software di operations"
-    prima: "una minoranza"
-    dopo: "tre owner formati"
-  - voce: "Nuovo sito"
-    dopo: "adottato da tutto lo staff interessato"
 ---
 
 ## Il problema
