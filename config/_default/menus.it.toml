@@ -1,9 +1,4 @@
 [[main]]
-  name = "Home"
-  pageRef = "/"
-  weight = 10
-
-[[main]]
   name = "Casi"
   pageRef = "casi"
   weight = 20
@@ -14,7 +9,45 @@
   weight = 30
 
 [[main]]
+  name = "Come lavoro"
+  url = "/#come-lavoro"
+  weight = 40
+
+[[main]]
   name = "Tema"
   weight = 90
   [main.params]
     action = "appearance"
+
+[[footer]]
+  name = "Casi"
+  pageRef = "casi"
+  weight = 10
+
+[[footer]]
+  name = "Prezzi"
+  pageRef = "prezzi"
+  weight = 20
+
+[[footer]]
+  name = "Come lavoro"
+  url = "/#come-lavoro"
+  weight = 30
+
+[[footer]]
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/mdelmonte/"
+  weight = 40
+  [footer.params]
+    rel = "me noopener noreferrer"
+    target = "_blank"
+
+[[footer]]
+  name = "Email"
+  url = "mailto:maurizio@mauriziodelmonte.it"
+  weight = 50
+
+[[footer]]
+  name = "Privacy"
+  pageRef = "privacy"
+  weight = 60

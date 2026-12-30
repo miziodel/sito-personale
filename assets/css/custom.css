@@ -150,23 +150,23 @@ header nav ul button:hover {
   color: var(--band-fg);
   margin-left: calc(50% - 50vw);
   margin-right: calc(50% - 50vw);
-  padding: clamp(44px, 6vw, 88px) max(var(--pad), calc((100vw - var(--col)) / 2)) clamp(40px, 5.5vw, 76px);
+  padding: clamp(24px, 3.5vw, 56px) max(var(--pad), calc((100vw - var(--col)) / 2)) clamp(28px, 4vw, 64px);
   margin-bottom: var(--gap);
 }
 
 .banda.hero .etichetta {
   color: var(--accent-band);
   letter-spacing: .12em;
-  margin: 0 0 clamp(18px, 2.6vw, 30px);
+  margin: 0 0 clamp(12px, 1.8vw, 22px);
 }
 
 .banda.hero h1 {
   text-transform: uppercase;
-  font-size: clamp(29px, 6vw, 92px);
-  line-height: .94;
+  font-size: clamp(28px, 4.6vw, 72px);
+  line-height: .98;
   letter-spacing: -.025em;
   font-weight: 500;
-  margin: 0 0 28px;
+  margin: 0 0 18px;
   max-width: none;
   color: var(--band-fg);
 }
@@ -431,7 +431,7 @@ figure.foto-profilo [hidden] {
   }
 
   .banda.hero h1 {
-    font-size: clamp(29px, 9vw, 60px);
+    font-size: clamp(28px, 7.5vw, 52px);
   }
 
   .banda.caso h1 {
@@ -447,6 +447,58 @@ figure.foto-profilo [hidden] {
     width: 360px;
     max-width: 100%;
     margin: 0 0 24px 0;
+  }
+}
+
+/* piè di pagina sulla stessa colonna della testata, con i link in mono */
+footer {
+  width: min(var(--col), 100%);
+  margin-inline: auto;
+}
+
+footer nav {
+  padding-bottom: 16px !important;
+}
+
+footer nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+footer nav li {
+  margin: 0 !important;
+  text-align: left !important;
+}
+
+footer nav a {
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted) !important;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+footer nav a span {
+  color: inherit !important;
+}
+
+footer nav a:hover {
+  color: var(--fg) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+@media (max-width: 819px) {
+  footer nav ul {
+    flex-direction: column;
+    gap: 10px;
   }
 }
 

@@ -5,12 +5,12 @@ description: "Maurizio Delmonte, facilitatore AI. Sviluppatore, product owner e 
 
 <div class="banda hero">
 
-<p class="etichetta">Per chi vuole accelerare con l'AI, partendo dal lavoro di tutti i giorni</p>
+<p class="etichetta">Aiuto le aziende a usare l'AI nel lavoro di tutti i giorni</p>
 
 # L'AI funziona meglio quando chi decide e chi la usa si parlano prima di introdurla.
 
-Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io sto nel mezzo, con i
-processi, il software e le persone.
+Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io sto nel mezzo: faccio
+parlare chi decide e chi usa l'AI.
 
 <figure class="foto-profilo">
   <img class="foto-poster" src="/img/maurizio-poster.jpg" alt="Maurizio Delmonte" width="640" height="360">
@@ -128,6 +128,6 @@ Ho lavorato in Abstract, 20tab e WEP; tra i clienti GS1, ECMWF, ENEA, l'Universi
 Se vuoi accelerare con l'AI, rispondimi con due righe: chi l'ha chiesta in azienda, e chi la usa ogni
 giorno. Da lì si capisce dove intervenire.
 
-[maurizio.delmonte@gmail.com](mailto:maurizio.delmonte@gmail.com)
+[maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it)
 
 Maurizio
