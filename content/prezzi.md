@@ -3,12 +3,12 @@ title: "Come si arriva al prezzo"
 description: "Come si incomincia: una mezz'ora in video. Due esempi di lavoro, l'audit iniziale e la policy AI, con quello che costano."
 ---
 
-Un incarico non ha un listino. La cifra viene dal lavoro.
+Un incarico non ha un listino. La cifra dipende dal lavoro richiesto.
 
 ## Come si incomincia
 
 Mezz'ora in video: mi racconti una cosa che non funziona. Ti dico se si può fare, con che passo e in
-quanto tempo; se no, ti dico no. Non si paga e non impegna.
+quanto tempo; altrimenti, ti dico no. Non si paga e non impegna.
 
 ## Un audit iniziale, per esempio
 
@@ -16,21 +16,21 @@ quanto tempo; se no, ti dico no. Non si paga e non impegna.
    vuole oggi per un lavoro. Ne esce un profilo per persona e una fotografia d'insieme.
 2. Una lista dei casi da provare, in ordine di impatto e facilità. Per i primi tre: cosa si fa, chi lo fa,
    come si misura.
-3. Tre sessioni uno a uno sui tre casi. Per ciascuno una scheda: si può fare, con che dati, in quanto
+3. Tre sessioni sui primi tre casi. Per ciascuno una scheda: si può fare, con che dati, in quanto
    tempo, chi decide.
 
-Un audit come questo, fino a 25 persone sondate, costa 2.400 euro. Si fa in tre passi e si decide un
+Un audit come questo, fino a 25 persone coinvolte, costa 2.400 euro. Si fa in tre passi e si decide un
 passo alla volta: dopo il primo si guarda il risultato e si decide se andare avanti.
 
 ## Una policy AI, per esempio
 
 1. Il perimetro: le policy e le regole che già esistono in azienda (IT, sicurezza, privacy, codice
-   etico), le indicazioni dell'AI Act e della legge italiana. Si decide con chi approva cosa la policy
-   copre, in che lingua e chi firma.
+   etico), le indicazioni dell'AI Act e della legge italiana. Si decide con chi approva cosa copre
+   la policy e chi firma.
 2. La bozza: i principi, le regole in linguaggio pratico, l'elenco degli strumenti approvati e di
-   quelli esclusi, e i tre passi per approvare uno strumento nuovo.
+   quelli esclusi, e i tre passi per aggiungere strumenti nuovi.
 3. La revisione: IT, risorse umane, chi usa l'AI, poi il legale dell'azienda. Due giri di commenti e
-   si arriva alla versione che il legale firma.
+   si arriva alla versione da condividere.
 4. La pubblicazione: l'approvazione, la diffusione allo staff, una sessione di spiegazione di un'ora
    e un canale per le domande.
 
