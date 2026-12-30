@@ -42,4 +42,5 @@ spiegazione allo staff è compresa.
   <h2 id="scrivimi">Scrivimi due righe</h2>
   <p>Chi l'ha chiesta in azienda, e chi la usa ogni giorno. Da lì si capisce da dove partire.</p>
   <p><a href="mailto:maurizio@mauriziodelmonte.it">maurizio@mauriziodelmonte.it</a></p>
+  <p>A presto, <br/>Maurizio</p>
 </div>

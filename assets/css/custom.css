@@ -365,6 +365,7 @@ html.dark #menu-wrapper {
 
 .prose .banda.contatti h2::before {
   border-color: #C97A50;
+  top: -18px;
 }
 
 .prose .banda.contatti .etichetta {
