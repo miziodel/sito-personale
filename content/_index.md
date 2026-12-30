@@ -127,8 +127,6 @@ Ho lavorato in Abstract, 20tab e WEP; tra i clienti GS1, ECMWF, ENEA, l'Universi
 
 </div>
 
-<div class="banda contatti">
-
 ## Confrontiamoci su un caso
 
 Se vuoi accelerare con l'AI, rispondimi con due righe: chi l'ha chiesta in azienda, e chi la usa ogni
@@ -137,5 +135,3 @@ giorno. Da lì si capisce dove intervenire.
 [maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it)
 
 Maurizio
-
-</div>

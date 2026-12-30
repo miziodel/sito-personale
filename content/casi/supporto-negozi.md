@@ -2,7 +2,7 @@
 title: "Da un prototipo a centinaia di negozi"
 date: 2026-12-30
 description: "Da un prototipo a servire centinaia di negozi: formazione degli utenti, supporto e integrazioni con i software gestionali esterni."
-etichetta: "2019 · azienda retail"
+etichetta: "2019"
 tesi: "Da un prototipo con quattro persone a un servizio in centinaia di negozi: supporto, formazione e integrazioni costruiti mentre il sistema cresceva."
 prove:
   - voce: "Team"
