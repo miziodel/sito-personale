@@ -1,5 +1,4 @@
 baseURL = "https://mauriziodelmonte.it/"
-languageCode = "it"
 defaultContentLanguage = "it"
 title = "Maurizio Delmonte"
 theme = "congo"
