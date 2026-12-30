@@ -1,6 +1,7 @@
-# Temporaneo (2026-12-30): sola verifica Gemini. Le pagine restano noindex, nofollow.
-# Al termine: ripristinare Disallow: / (git history).
-User-agent: *
+# Temporaneo (2026-12-30): solo il fetcher Gemini (Google-Extended) per la verifica.
+# Le pagine restano noindex, nofollow; gli altri agenti restano bloccati.
+User-agent: Google-Extended
 Allow: /
 
-Sitemap: {{ "sitemap.xml" | absURL }}
+User-agent: *
+Disallow: /
