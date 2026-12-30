@@ -4,12 +4,11 @@ layout: "single"
 description: "Casi aziendali: il problema, cosa ho fatto, i numeri e cosa non ha funzionato."
 ---
 
-Cinque casi. Ognuno con il problema, cosa ho fatto, i numeri e cosa non ha funzionato.
+Quattro casi. Ognuno con il problema, cosa ho fatto, i numeri e cosa non ha funzionato.
 
-- [Un software potente, usato da pochi](/casi/adozione-software/)
-- [Da quattro persone a centinaia di negozi](/casi/supporto-negozi/)
-- [Da product owner ad agile coach](/casi/team-prodotto/)
-- [Una policy AI, prima degli strumenti](/casi/policy-ai-prima-degli-strumenti/)
-- [Dove l'AI entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/)
+- [Dove l'AI entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/): 2026 · gruppo di impiantistica. Una policy, le licenze, un primo caso d'uso.
+- [Una policy AI, prima degli strumenti](/casi/policy-ai-prima-degli-strumenti/): 2025 · WEP. La regola scritta e l'elenco degli strumenti approvati.
+- [Un software potente, usato da pochi](/casi/adozione-software/): 2024. Dalla cultura che ha prodotto un software di operations senza adozione al nuovo sito adottato senza scossoni.
+- [Da quattro persone a centinaia di negozi](/casi/supporto-negozi/): 2019. Formazione degli utenti, supporto da zero e integrazioni con i gestionali esterni.
 
 <p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>

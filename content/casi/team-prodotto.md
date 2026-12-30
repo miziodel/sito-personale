@@ -1,6 +1,7 @@
 ---
 title: "Da product owner ad agile coach"
 date: 2026-11-28
+draft: true
 description: "Da product owner ad agile coach: un team di prodotto che puntava alla perfezione del software, non al valore percepito dal cliente."
 ---
 
@@ -29,6 +30,4 @@ committente che vuole ridurre il costo di sviluppare la soluzione giusta.
 
 ## La domanda del cliente
 
-"Il mio team tecnico lavora per la perfezione o per il valore?"
-
-<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>
+«Il mio team tecnico lavora per la perfezione o per il valore?»

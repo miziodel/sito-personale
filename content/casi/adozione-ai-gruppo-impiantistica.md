@@ -65,5 +65,3 @@ Dietro c'è un elenco di altri casi d'uso: la ricerca sui documenti di commessa,
 sistema di gestione degli edifici, il cruscotto di controllo e la raccolta dati dagli impianti.
 
 Sto formando una persona del team IT, perché i casi d'uso vadano avanti anche senza di me.
-
-<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>

@@ -53,5 +53,3 @@ usate: gli utenti le dimenticavano. Le funzioni c'erano, il modo di usarle no.
 ## La domanda del cliente
 
 «Abbiamo il software. Perché nessuno lo usa?»
-
-<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>

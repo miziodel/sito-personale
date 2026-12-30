@@ -271,6 +271,21 @@ html.dark #menu-wrapper {
   font-weight: 400;
 }
 
+/* coda di ogni caso: domanda, email, come si incomincia */
+.cta-caso {
+  max-width: var(--col);
+  margin: var(--gap) auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
+  font-size: clamp(15px, .4vw + 12px, 17px);
+  line-height: 1.5;
+}
+
+.cta-caso p {
+  margin: 0 0 8px;
+  max-width: none;
+}
+
 .prose h1 {
   font-size: clamp(34px, 6vw, 72px);
   line-height: 1.04;

@@ -54,5 +54,3 @@ interventi e tempo.
 ## La domanda del cliente
 
 «Da dove si comincia, con l'AI?»
-
-<p class="nota"><a href="/#come-lavoro">Cosa faccio e come lavoro</a></p>
