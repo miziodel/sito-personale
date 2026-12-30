@@ -320,22 +320,22 @@ html.dark #menu-wrapper {
 .prose .banda.sezione ol {
   list-style: none;
   padding-left: 0;
+  margin: 20px 0 28px;
   counter-reset: passo;
 }
 
 .prose .banda.sezione ol li {
   counter-increment: passo;
-  position: relative;
-  padding-left: clamp(44px, 4.4vw, 64px);
+  display: grid;
+  grid-template-columns: 2.6em minmax(0, 1fr);
+  align-items: baseline;
+  padding-left: 0;
 }
 
 .prose .banda.sezione ol li::before {
   content: counter(passo, decimal-leading-zero);
-  position: absolute;
-  left: 0;
-  top: -.12em;
   font-family: var(--mono);
-  font-size: clamp(22px, 2.2vw, 30px);
+  font-size: 1.45em;
   line-height: 1;
   color: var(--accent-band);
 }
