@@ -144,6 +144,26 @@ header nav ul button:hover {
   color: var(--fg) !important;
 }
 
+/* menu hamburger: fondo quasi pieno del tema e voci in colore testo,
+   così restano leggibili anche sopra la banda sabbia (prima l'overlay era al 50%) */
+#menu-wrapper {
+  background: rgba(250, 250, 250, .97) !important;
+}
+
+html.dark #menu-wrapper {
+  background: rgba(16, 18, 20, .97) !important;
+}
+
+#menu-wrapper a,
+#menu-wrapper button {
+  color: var(--fg) !important;
+}
+
+#menu-wrapper a:hover,
+#menu-wrapper button:hover {
+  color: var(--accent) !important;
+}
+
 /* la banda della hero, come in R1 */
 .prose .banda.hero {
   background: var(--warm);
