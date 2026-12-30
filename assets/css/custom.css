@@ -286,6 +286,111 @@ html.dark #menu-wrapper {
   max-width: none;
 }
 
+/* banda delle sezioni in home: «Come lavoro», sabbia full-bleed come la hero */
+.prose .banda.sezione {
+  background: var(--warm);
+  color: var(--band-fg);
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: clamp(44px, 6vw, 88px) max(var(--pad), calc((100vw - var(--col)) / 2)) clamp(40px, 5.5vw, 76px);
+  margin-bottom: var(--gap);
+}
+
+.prose .banda.sezione h2,
+.prose .banda.sezione h3,
+.prose .banda.sezione p,
+.prose .banda.sezione li {
+  color: var(--band-fg);
+}
+
+.prose .banda.sezione h2 {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.prose .banda.sezione h2::before {
+  border-color: var(--accent-band);
+}
+
+.prose .banda.sezione a {
+  color: var(--accent-band);
+}
+
+.prose .banda.sezione ol {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: passo;
+}
+
+.prose .banda.sezione ol li {
+  counter-increment: passo;
+  position: relative;
+  padding-left: clamp(44px, 4.4vw, 64px);
+}
+
+.prose .banda.sezione ol li::before {
+  content: counter(passo, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: -.12em;
+  font-family: var(--mono);
+  font-size: clamp(22px, 2.2vw, 30px);
+  line-height: 1;
+  color: var(--accent-band);
+}
+
+/* banda dei contatti: scura di giorno, sabbia di notte */
+.prose .banda.contatti {
+  background: #0E1012;
+  color: #E9EBEC;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  padding: clamp(44px, 6vw, 88px) max(var(--pad), calc((100vw - var(--col)) / 2)) clamp(48px, 6vw, 92px);
+  margin-top: var(--gap);
+}
+
+.prose .banda.contatti h2,
+.prose .banda.contatti p {
+  color: #E9EBEC;
+}
+
+.prose .banda.contatti h2 {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 0;
+}
+
+.prose .banda.contatti h2::before {
+  border-color: #C97A50;
+}
+
+.prose .banda.contatti .etichetta {
+  color: #C97A50;
+}
+
+.prose .banda.contatti a {
+  color: #C97A50;
+}
+
+html.dark .prose .banda.contatti {
+  background: #E7E4DE;
+}
+
+html.dark .prose .banda.contatti h2,
+html.dark .prose .banda.contatti p {
+  color: #0E1012;
+}
+
+html.dark .prose .banda.contatti a,
+html.dark .prose .banda.contatti .etichetta {
+  color: #A64928;
+}
+
+html.dark .prose .banda.contatti h2::before {
+  border-color: #A64928;
+}
+
 .prose h1 {
   font-size: clamp(34px, 6vw, 72px);
   line-height: 1.04;

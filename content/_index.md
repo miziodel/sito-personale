@@ -106,6 +106,8 @@ viene la frase in cima alla pagina.
 I risultati sono nei casi: [Un software potente, usato da pochi](/casi/adozione-software/) e [Dove l'AI
 entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/).
 
+<div class="banda sezione">
+
 ## Come lavoro
 
 1. Raccolgo gli obiettivi strategici da chi decide in azienda.
@@ -123,6 +125,10 @@ non costruisco niente che regga solo finché ci sono io a guardarlo.
 
 Ho lavorato in Abstract, 20tab e WEP; tra i clienti GS1, ECMWF, ENEA, l'Università di Bologna e Luxottica.
 
+</div>
+
+<div class="banda contatti">
+
 ## Confrontiamoci su un caso
 
 Se vuoi accelerare con l'AI, rispondimi con due righe: chi l'ha chiesta in azienda, e chi la usa ogni
@@ -131,3 +137,5 @@ giorno. Da lì si capisce dove intervenire.
 [maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it)
 
 Maurizio
+
+</div>
