@@ -1,4 +1,6 @@
-# Pre-lancio (2026-12-28): niente indicizzazione né agenti.
-# Alla pubblicazione: ripristinare la policy — ricerca consentita, training escluso (in git history).
+# Temporaneo (2026-12-30): sola verifica Gemini. Le pagine restano noindex, nofollow.
+# Al termine: ripristinare Disallow: / (git history).
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: {{ "sitemap.xml" | absURL }}
