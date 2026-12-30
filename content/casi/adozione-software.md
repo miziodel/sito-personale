@@ -1,7 +1,7 @@
 ---
 title: "Un software potente, usato da pochi"
 date: 2026-11-28
-description: "Un software potente, usato da pochi: 2024. Dalla cultura che ha prodotto un software di operations senza adozione al nuovo sito adottato senza scossoni."
+description: "Dalla cultura che ha prodotto un software di operations usato da una minoranza al nuovo sito, strumento di vendita principale, adottato da tutto lo staff."
 etichetta: "2024"
 tesi: "Spostare la cultura di prodotto: dal software di operations usato a pieno da una minoranza al nuovo sito adottato senza scossoni, alle iniziative di digital transformation con l'adozione dalle prime fasi."
 prove:
