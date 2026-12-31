@@ -14,7 +14,7 @@ Se trovi un refuso o un link rotto, segnalalo.
 Non essere gentile: le critiche mi fanno migliorare, i complimenti no!
 
 Mandami le tue risposte su WhatsApp o Telegram, oppure per email a
-[maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it?subject=Parere%20sul%20sito%20personale)
+{{< email oggetto="Parere sul sito personale" >}}
 con oggetto «Parere sul sito personale».
 
 Se preferisci, mandami le tue risposte in un vocale!

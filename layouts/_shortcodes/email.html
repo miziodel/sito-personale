@@ -1,0 +1,3 @@
+{{- $oggetto := .Get "oggetto" | default "" -}}
+{{- $link := .Get "link" | default "si" -}}
+{{- partial "email.html" (dict "oggetto" $oggetto "link" $link) -}}

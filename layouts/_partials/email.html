@@ -1,0 +1,10 @@
+{{- /* Indirizzo mai intero nel sorgente: le lettere esca (classe .e) sono nascoste dal CSS,
+       il resto lo compone assets/js/email.js sugli href="mailto:" vuoti.
+       Parametri: oggetto (stringa, facoltativo), link ("no" per il solo testo, altrimenti link). */ -}}
+{{- $oggetto := .oggetto | default "" -}}
+{{- $link := .link | default "si" -}}
+{{- if ne $link "no" -}}
+<a href="mailto:"{{ with $oggetto }} data-oggetto="{{ . }}"{{ end }}>maurizio<span class="e">v7</span>@<span class="e">q2</span>mauriziodelmonte.it</a>
+{{- else -}}
+<span>maurizio<span class="e">v7</span>@<span class="e">q2</span>mauriziodelmonte.it</span>
+{{- end -}}

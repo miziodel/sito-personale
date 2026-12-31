@@ -11,7 +11,7 @@ visita https://mauriziodelmonte.it e a chi scrive al Titolare.
 ## Titolare del trattamento
 
 Titolare del trattamento è Maurizio Delmonte. Per ogni richiesta sui tuoi dati scrivi a
-[maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it).
+{{< email >}}.
 
 Il Titolare non ha designato un Responsabile della protezione dei dati (DPO): non ricorrono i casi
 previsti dall'articolo 37 del GDPR.
@@ -95,7 +95,7 @@ Puoi esercitare in ogni momento i diritti previsti dagli articoli 15-22 GDPR:
 - opposizione al trattamento fondato sul legittimo interesse;
 - revoca del consenso, senza pregiudizio per la liceità del trattamento svolto prima della revoca.
 
-Scrivi a maurizio@mauriziodelmonte.it per esercitare un diritto: ricevi un riscontro entro un mese. Se
+Scrivi a {{< email link="no" >}} per esercitare un diritto: ricevi un riscontro entro un mese. Se
 ritieni violata la normativa, puoi proporre reclamo al Garante per la protezione dei dati personali
 (www.garanteprivacy.it).
 
