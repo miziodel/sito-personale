@@ -3,13 +3,10 @@
 </article>
 <script>
 (function () {
-  var p = document.querySelector('.foto-profilo .foto-poster');
-  var g = document.querySelector('.foto-profilo .foto-gif');
-  if (!p || !g) return;
-  function show() { g.hidden = false; p.hidden = true; }
-  function fail() { g.remove(); }
-  if (g.complete && g.naturalWidth) { show(); return; }
-  g.addEventListener('load', show, { once: true });
-  g.addEventListener('error', fail, { once: true });
+  var v = document.querySelector('.foto-profilo .foto-video');
+  if (v && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    v.src = '/img/maurizio.mp4';
+    v.play();
+  }
 })();
 </script>

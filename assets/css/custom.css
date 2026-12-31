@@ -494,16 +494,13 @@ figure.foto-profilo {
   margin: 0 0 24px 32px;
 }
 
-figure.foto-profilo img {
+figure.foto-profilo img,
+figure.foto-profilo video {
   display: block;
   width: 100%;
   height: auto;
   filter: grayscale(1);
   border-radius: 0;
-}
-
-figure.foto-profilo [hidden] {
-  display: none;
 }
 
 .situazioni {

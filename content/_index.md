@@ -13,8 +13,7 @@ Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io
 processi, il software e le persone.
 
 <figure class="foto-profilo">
-  <img class="foto-poster" src="/img/maurizio-poster.jpg" alt="Maurizio Delmonte" width="640" height="360">
-  <img class="foto-gif" src="/img/maurizio.gif" alt="" width="640" height="360" hidden>
+  <video class="foto-video" width="640" height="360" muted playsinline loop preload="none" poster="/img/maurizio-poster.jpg" aria-label="Maurizio Delmonte"></video>
 </figure>
 
 Ingegnere di formazione, sono stato sviluppatore, poi project manager, poi product owner, infine
