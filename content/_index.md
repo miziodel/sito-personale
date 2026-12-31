@@ -1,24 +1,27 @@
 ---
 title: ""
 description: "Maurizio Delmonte, facilitatore AI. Sviluppatore, product owner e responsabile della trasformazione digitale: aiuto le aziende a usare l'AI ogni giorno."
+aliases: ["/prezzi/"]
 ---
 
 <div class="banda hero">
 
-<p class="etichetta">Aiuto le aziende a usare l'AI nel lavoro di tutti i giorni</p>
+<p class="etichetta">Consulenza per l'implementazione dell'AI in azienda</p>
 
-# L'AI funziona meglio quando chi decide e chi la usa si parlano prima di introdurla.
+# Analizzo dove l'AI serve davvero e rendo più efficiente il lavoro di tutti i giorni.
 
-Chi decide porta la visione e il budget. Chi usa porta la giornata di lavoro. Io sto nel mezzo, con i
-processi, il software e le persone.
+Come aumentare l'efficienza? Io parto da chi svolge il lavoro ogni giorno: 
+come opera, dove si blocca, di cosa ha bisogno. Poi si sceglie cosa
+cambiare per accelerare con l'AI, e faccio in modo che entri nelle abitudini.
 
 <figure class="foto-profilo">
   <video class="foto-video" width="640" height="360" muted playsinline loop preload="none" poster="/img/maurizio-poster.jpg" aria-label="Maurizio Delmonte"></video>
 </figure>
 
 Ingegnere di formazione, sono stato sviluppatore, poi project manager, poi product owner, infine
-responsabile della trasformazione digitale. Ventisei anni di esperienza, dal 2000. Dal 2006 lavoro a
-distanza con team distribuiti.
+responsabile della trasformazione digitale. Ventisei anni di esperienza. Dal 2006 lavoro a
+distanza con team distribuiti. Da febbraio 2025 uso l'AI ogni giorno per lavorare: ho scritto policy AI
+e affiancato chi la usa in più aziende; i miei strumenti di lavoro li costruisco con l'AI.
 
 </div>
 
@@ -100,7 +103,8 @@ Lo usava a pieno una minoranza delle persone.
 
 Cercare colpevoli non serve a nessuno. Il punto era capire, prima di costruire il software, come lavora chi
 lo userà. Da lì si sceglie cosa costruire, chi cambia abitudini e con quale supporto. Da storie come questa
-viene la frase in cima alla pagina.
+viene la frase che tengo a mente: l'AI funziona meglio quando chi decide e chi la usa si parlano prima di
+introdurla.
 
 I risultati sono nei casi: [Un software potente, usato da pochi](/casi/adozione-software/) e [Dove l'AI
 entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/).
@@ -109,14 +113,21 @@ entra in un gruppo di impiantistica](/casi/adozione-ai-gruppo-impiantistica/).
 
 ## Come lavoro
 
+Tre cose, a seconda di dove si parte. Un audit per capire come si lavora oggi, dove l'AI può entrare e
+cosa conviene provare per primo. L'affiancamento delle persone più promettenti: vedo come lavorano e
+realizzo con loro i modi in cui l'AI alleggerisce le loro attività. La policy AI: cosa si può usare, con
+quali dati e chi risponde.
+
 1. Raccolgo gli obiettivi strategici da chi decide in azienda.
 2. Faccio raccontare il processo alle persone che ci lavorano ogni giorno e lo disegno con loro.
 3. Aggancio a quel disegno bisogni, problemi e desideri emersi.
 4. Guido la costruzione di una roadmap che risponde a quelle opportunità, un passo alla volta.
 5. Metto l'adozione dentro il piano operativo, con una persona che se ne prende cura ogni giorno.
 
-Il secondo passo è quello che si salta più spesso. Le richieste arrivano da chi il processo non lo esegue, e
-nessuno ha ancora chiesto a chi ci lavora dentro cosa gli manca.
+Si comincia con una mezz'ora in video: mi racconti una cosa che non funziona. Ti dico se si può fare,
+con che passo e in quanto tempo; altrimenti, ti dico no. Senza impegno.
+
+Quanto costa non usare l'AI, o usarla male?
 
 Due cose valgono per ogni incarico. La prima: lo prendo se ho il mandato di cambiare ciò di cui rispondo.
 Per questo ho detto no a ruoli da IT Manager e da CTO: quei titoli difendono, non propongono. La seconda:
@@ -128,9 +139,9 @@ Ho lavorato in Abstract, 20tab e WEP; tra i clienti GS1, ECMWF, ENEA, l'Universi
 
 ## Confrontiamoci su un caso
 
-Se vuoi accelerare con l'AI, rispondimi con due righe: chi l'ha chiesta in azienda, e chi la usa ogni
-giorno. Da lì si capisce dove intervenire.
+Se vuoi portare l'AI nel lavoro di tutti i giorni, rispondimi con due righe: chi l'ha chiesta in azienda,
+e chi la usa ogni giorno. Da lì si capisce dove intervenire.
 
-[maurizio@mauriziodelmonte.it](mailto:maurizio@mauriziodelmonte.it)
+{{< email >}}
 
 A presto, <br/>Maurizio

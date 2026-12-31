@@ -4,11 +4,6 @@
   weight = 20
 
 [[main]]
-  name = "Prezzi"
-  pageRef = "prezzi"
-  weight = 30
-
-[[main]]
   name = "Come lavoro"
   url = "/#come-lavoro"
   weight = 40
@@ -30,11 +25,6 @@
   weight = 10
 
 [[footer]]
-  name = "Prezzi"
-  pageRef = "prezzi"
-  weight = 20
-
-[[footer]]
   name = "Come lavoro"
   url = "/#come-lavoro"
   weight = 30
@@ -49,7 +39,7 @@
 
 [[footer]]
   name = "Email"
-  url = "mailto:maurizio@mauriziodelmonte.it"
+  url = "mailto:"
   weight = 50
 
 [[footer]]
