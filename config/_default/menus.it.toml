@@ -8,12 +8,6 @@
   pageRef = "casi"
   weight = 40
 
-[[main]]
-  name = "Tema"
-  weight = 90
-  [main.params]
-    action = "appearance"
-
 [[footer]]
   name = "Home"
   pageRef = "/"

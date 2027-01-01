@@ -42,7 +42,7 @@ via, si perde.
 
 ### Nessuno ha deciso quali dati possono entrare negli strumenti AI
 
-Capita di vedere contratti, listini ed email dei clienti incollati negli strumenti AI, perché è comodo.
+Capita di vedere contratti, listini ed email dei clienti incollati in una chat AI, perché è comodo.
 Manca una regola su cosa può uscire dall'azienda: quale documento, verso quale strumento AI, con quale
 criterio, e chi risponde se esce.
 
@@ -82,8 +82,11 @@ Il metodo per uscirne è qui sotto.
 
 Di solito il primo passo è uno di questi:
 - un audit: come si lavora oggi, dove l'AI può entrare e cosa conviene provare subito;
-- l'affiancamento di chi inizia per primo: vedo come lavorano e alleggeriamo le attività con l'AI;
+- l'affiancamento di chi inizia per primo: vedo come alleggerirne le attività con l'AI;
 - una policy AI: cosa si può usare, con quali dati e chi risponde.
+
+Non prendo un incarico senza il mandato di cambiare ciò di cui rispondo, e non costruisco niente che
+regga solo finché ci sono io a guardarlo.
 
 Se manca un pezzo per andare avanti, lo costruisco: un prompt, una guida, un plugin o un agente che lavora sui dati aziendali, dentro gli
 strumenti già in uso.
@@ -96,9 +99,9 @@ dove partire e in quanto tempo. Altrimenti ti dico di no.
 ## Le storie dietro al metodo
 
 Nel 2024, in uno dei miei ultimi incarichi, ho visto un software costruito in azienda, su misura: potente,
-pieno di funzioni. Lo usava a pieno un'esigua minoranza delle persone.
+pieno di comandi. Lo usava a pieno un'esigua minoranza delle persone.
 
-Cercare colpevoli non serve: il punto è capire, prima di costruire nuove funzioni, come lavora chi le userà.
+Cercare colpevoli non serve: il punto è capire, prima di aggiungere funzioni, come lavora chi le userà.
 Da quella storia viene un criterio che tengo a mente:
 l'AI funziona meglio quando chi decide e chi la usa si parlano prima di introdurla.
 
@@ -110,9 +113,8 @@ Alcuni casi mostrano cosa ho fatto e cosa non ha funzionato: [Leggi i casi](/cas
 
 Quanto tempo si perde quando l'AI entra nei processi senza metodo?
 
-Se vuoi lavorare meglio ogni giorno, scrivimi due righe:
-chi vuole introdurre questi strumenti in azienda e chi dovrà usarli.
-Da lì capisco dove intervenire.
+Scrivimi due righe: chi vuole introdurre questi strumenti in azienda e chi dovrà usarli. Da lì capisco
+dove intervenire.
 
 {{< email >}}
 
