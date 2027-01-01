@@ -1,6 +1,7 @@
-# Temporaneo (2026-12-30): solo il fetcher Gemini (Google-Extended) per la verifica.
-# Le pagine restano noindex, nofollow; gli altri agenti restano bloccati.
-User-agent: Google-Extended
+# Pre-lancio: le pagine restano noindex, nofollow (params.toml).
+# Sbloccato solo LinkedInBot, che legge le card dei link (Post Inspector).
+# Al lancio: togliere il blocco e ripristinare la policy ricerca sì, training no.
+User-agent: LinkedInBot
 Allow: /
 
 User-agent: *
