@@ -1,6 +1,6 @@
 ---
 title: ""
-description: "Maurizio Delmonte, Consulente AI. Sviluppatore, product owner e responsabile della trasformazione digitale: uso l’AI per rendere più efficienti i processi aziendali."
+description: "Maurizio Delmonte, consulente AI. Sviluppatore, product owner e responsabile della trasformazione digitale: uso l’AI per rendere più efficienti i processi aziendali."
 aliases: ["/prezzi/"]
 ---
 
