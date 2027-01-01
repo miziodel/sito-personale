@@ -1,11 +1,11 @@
 [[main]]
-  name = "Casi"
-  pageRef = "casi"
+  name = "Come lavoro"
+  url = "/#come-lavoro"
   weight = 20
 
 [[main]]
-  name = "Come lavoro"
-  url = "/#come-lavoro"
+  name = "Casi"
+  pageRef = "casi"
   weight = 40
 
 [[main]]
@@ -20,13 +20,13 @@
   weight = 5
 
 [[footer]]
-  name = "Casi"
-  pageRef = "casi"
+  name = "Come lavoro"
+  url = "/#come-lavoro"
   weight = 10
 
 [[footer]]
-  name = "Come lavoro"
-  url = "/#come-lavoro"
+  name = "Casi"
+  pageRef = "casi"
   weight = 30
 
 [[footer]]

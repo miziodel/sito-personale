@@ -9,9 +9,9 @@ copyright = "© 2026 Maurizio Delmonte"
 [params]
   dateFormat = "2 January 2006"
   mainSections = ["casi", "scritti"]
-  description = "Gli strumenti ci sono già. Manca l'adozione."
+  description = "Consulente AI: rendo più efficiente il lavoro di tutti i giorni."
 
 [params.author]
   name = "Maurizio Delmonte"
-  headline = "Facilitatore AI"
+  headline = "Consulente AI"
   bio = ""
