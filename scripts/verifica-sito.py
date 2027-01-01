@@ -218,12 +218,18 @@ def main() -> int:
     # --- Lettura di tutte le pagine HTML ---
     pages: dict[str, Page] = {}
     raw_html: dict[str, str] = {}
+    alias_pages: set[str] = set()
     for f in sorted(out.rglob("*.html")):
         rel = f.relative_to(out).as_posix()
         try:
             text = f.read_text(encoding="utf-8", errors="replace")
         except OSError:
             err(f"{rel}: non leggibile")
+            continue
+        # Le pagine di alias di Hugo (ex URL di una pagina spostata) sono solo un redirect:
+        # niente description, h1 o meta social. Non sono pagine del sito e non si controllano.
+        if re.search(r"http-equiv\s*=\s*[\"']?refresh", text, re.I):
+            alias_pages.add(rel)
             continue
         p = Page()
         p.feed(text)
@@ -478,7 +484,7 @@ def main() -> int:
     if biggest:
         print(f"INFO: build {total / 1024 / 1024:.1f} MB in {len(all_files)} file; piu' pesante: "
               f"{biggest.relative_to(out).as_posix()} {biggest.stat().st_size / 1024:.0f} kB")
-    print(f"INFO: {len(pages)} pagine HTML, {internal_links} link/asset interni, "
+    print(f"INFO: {len(pages)} pagine HTML, {len(alias_pages)} alias, {internal_links} link/asset interni, "
           f"{len(drafts)} draft, stato {'chiuso (noindex)' if closed_mode else 'aperto'}")
 
     for w in warnings:
